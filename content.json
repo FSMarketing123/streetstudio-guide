@@ -1,0 +1,2966 @@
+{
+ "meta": {
+  "source": "docs/WORKFLOWS.md (StreetStudio repo, main)",
+  "commit": "6860b48",
+  "commitDate": "2026-11-30 19:37",
+  "generated": "2026-11-30"
+ },
+ "roles": [
+  {
+   "id": "mka",
+   "label": "Marketing + Admin",
+   "short": "Marketing + Admin",
+   "about": "You see every group and every project, plus the admin pages: Settings, Template Library, Report, Bugs & Suggestions, Published Sites and Brand Overrides."
+  },
+  {
+   "id": "mkt",
+   "label": "Marketing",
+   "short": "Marketing",
+   "about": "You see all four groups (Marketing, Enterprise, Capital Markets, Insurance) and every project, plus Brand Overrides and Market Report Site requests."
+  },
+  {
+   "id": "ent",
+   "label": "Enterprise",
+   "short": "Enterprise",
+   "about": "You see the Enterprise group: the Enterprise pitch deck and the shared Market Report templates. You see Enterprise projects and Market Reports you or your team started."
+  },
+  {
+   "id": "cm",
+   "label": "Capital Markets",
+   "short": "Capital Markets",
+   "about": "You see the Enterprise and Capital Markets groups: IVS, Institutional (20M+) and Capital Advisory templates. You see Enterprise projects, Capital Markets projects, and projects you started."
+  },
+  {
+   "id": "ins",
+   "label": "Insurance",
+   "short": "Insurance",
+   "about": "You see the Enterprise and Insurance groups: Insurance pitch decks, flyers, team pages and estimates, plus maps and websites. You see Enterprise projects and your Insurance team's projects."
+  }
+ ],
+ "sections": [
+  {
+   "id": "quick-start",
+   "title": "Quick start",
+   "icon": "flag",
+   "lead": "Every project follows the same path, whatever its type.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "universal": true,
+   "blocks": [
+    {
+     "type": "shot",
+     "src": "shots/home.webp",
+     "caption": "Home: search everything, or click Choose a template to start."
+    },
+    {
+     "type": "steps",
+     "title": "The nine steps",
+     "items": [
+      "**Click Create** on the left rail (or **Choose a template** on Home) and pick a template card.",
+      "**Choose how to start** (documents with 3+ pages only): the whole template, or just the cover, a blank page and the back cover.",
+      "**Fill in Setup:** design system, business line, and the project name.",
+      "**Add your files in Intake:** drop photos, spreadsheets, PDFs or links. Studio fills in the matching text.",
+      "**Edit the pages:** click any text to type over it, click any photo to replace it.",
+      "**Click Mark Complete.** StreetStudio checks the work against the brand rules and flags anything to fix.",
+      "**The version is locked** and saved in Projects → Versions & files (HTML and PDF).",
+      "**Web projects go live** on pages.franklinst.com within seconds. Print projects are saved to the Drive.",
+      "**Need changes later?** Click **Reopen as vN+1**, edit, and Mark Complete again."
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "Nothing in Intake is required. You can skip it and type straight onto the pages.",
+      "A live web page keeps the old version until you Mark Complete again.",
+      "Anyone who can see a project can edit, complete and reopen it."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "getting-around",
+   "title": "Getting around",
+   "icon": "home",
+   "lead": "The left rail takes you everywhere. On phones it becomes a bar along the bottom, with More for everything else.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "universal": true,
+   "blocks": [
+    {
+     "type": "table",
+     "title": "The rail",
+     "head": [
+      "Button",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Home",
+       "One search box for projects, templates and client logos, plus Create Something and the tour buttons"
+      ],
+      [
+       "Create",
+       "Opens the Create a project pop-up (stays highlighted while it's open)"
+      ],
+      [
+       "Projects",
+       "Every project you can see. A badge shows waiting Market Report Site requests (Marketing)"
+      ],
+      [
+       "Brand",
+       "Brand guidelines, messaging, downloads and client logos"
+      ],
+      [
+       "What's New",
+       "Product news"
+      ],
+      [
+       "Settings",
+       "Your own settings: profile, the emails you get, your team's email list, default business line (people who aren't admins; admins use the avatar menu → Your settings)"
+      ],
+      [
+       "Support · Report a Bug · Suggestion Box",
+       "At the bottom of the rail"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "text": "**Admin** opens Settings straight away. The other admin pages are tabs along the top: Settings · Template Library · Report · Bugs & Suggestions · Published Sites · Brand Overrides. A badge shows open bugs and new brand overrides. Your personal settings are under the avatar button at the top right → **Your settings**.",
+     "tone": "info",
+     "roles": [
+      "mka"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "You see a **Team** button with **Brand Overrides** (brand-check overrides waiting for Marketing review). Template editors also get the **Template Library** there, where **＋ Add template → Upload a design (PDF)** turns a Canva, InDesign or PowerPoint PDF into a template.",
+     "tone": "info",
+     "roles": [
+      "mkt"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "If you're a template editor, a **Team** button gives you the **Template Library**, where **＋ Add template → Upload a design (PDF)** turns a Canva, InDesign or PowerPoint PDF into a template.",
+     "tone": "info",
+     "roles": [
+      "ent",
+      "cm",
+      "ins"
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Every page has a link you can bookmark or share",
+     "head": [
+      "Link",
+      "Opens"
+     ],
+     "rows": [
+      [
+       "#home",
+       "Home"
+      ],
+      [
+       "#create",
+       "The Create pop-up"
+      ],
+      [
+       "#create-<type>",
+       "Create, scrolled to that type"
+      ],
+      [
+       "#projects",
+       "All projects"
+      ],
+      [
+       "#projects-mine",
+       "Your projects"
+      ],
+      [
+       "#files",
+       "Versions & files"
+      ],
+      [
+       "#brand",
+       "Brand Library"
+      ],
+      [
+       "#mysettings",
+       "Your settings"
+      ],
+      [
+       "#p-<project id>",
+       "One project"
+      ]
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "Back and Forward work everywhere.",
+      "Inside a project, the Back button names where it goes: Back to Projects, Back to Template Library, or the project you came from.",
+      "Old links still work and redirect to the new pages."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "start",
+   "title": "Start a project",
+   "icon": "plus",
+   "lead": "Open Create, pick a template card, and your project opens from it.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "universal": true,
+   "blocks": [
+    {
+     "type": "steps",
+     "title": "How to start",
+     "items": [
+      "Click **Create** on the rail. You can also use Home → **Choose a template**, or the **＋** on Projects.",
+      "Pick your group on the left, or type in **What would you like to create?** to search every group.",
+      "Find your project type's row and click a template card. Use **‹ ›** or **See all** to browse; **How-to** plays that type's video.",
+      "If it's a document with 3 or more pages, choose **Start from template** or **Start from scratch**.",
+      "The project opens on its **Setup** tab."
+     ]
+    },
+    {
+     "type": "shot",
+     "src": "shots/create-marketing.webp",
+     "caption": "You see all four groups. This is the Marketing group: one row per project type.",
+     "roles": [
+      "mka"
+     ]
+    },
+    {
+     "type": "shot",
+     "src": "shots/create-marketing.webp",
+     "caption": "You see all four groups. This is the Marketing group: one row per project type.",
+     "roles": [
+      "mkt"
+     ]
+    },
+    {
+     "type": "shot",
+     "src": "shots/create-enterprise.webp",
+     "caption": "You see one group, Enterprise. Shared Market Report templates also appear here for you.",
+     "roles": [
+      "ent"
+     ]
+    },
+    {
+     "type": "shot",
+     "src": "shots/create-capital.webp",
+     "caption": "You see two groups, Enterprise and Capital Markets. This is your Capital Markets group: IVS, Institutional (20M+) and Capital Advisory templates.",
+     "roles": [
+      "cm"
+     ]
+    },
+    {
+     "type": "shot",
+     "src": "shots/create-insurance.webp",
+     "caption": "You see two groups, Enterprise and Insurance. This is your Insurance group: estimates, pitch decks, flyers, team pages, maps and websites.",
+     "roles": [
+      "ins"
+     ]
+    },
+    {
+     "type": "table",
+     "title": null,
+     "head": [
+      "Part of the pop-up",
+      "What it's for"
+     ],
+     "rows": [
+      [
+       "For you",
+       "Your most used templates, then popular ones, plus a link to each group"
+      ],
+      [
+       "Your groups",
+       "Only the groups your team can use"
+      ],
+      [
+       "Request a template",
+       "Ask for something new; pick the kind of template and it goes to the StreetStudio team"
+      ],
+      [
+       "Which should I create?",
+       "A guide to picking the right project type"
+      ]
+     ]
+    },
+    {
+     "type": "shot",
+     "src": "shots/start-from.webp",
+     "caption": "Documents with 3+ pages ask how you want to start.",
+     "roles": [
+      "mka"
+     ]
+    },
+    {
+     "type": "shot",
+     "src": "shots/start-from.webp",
+     "caption": "Documents with 3+ pages ask how you want to start.",
+     "roles": [
+      "mkt"
+     ]
+    },
+    {
+     "type": "shot",
+     "src": "shots/start-from-enterprise.webp",
+     "caption": "Documents with 3+ pages ask how you want to start.",
+     "roles": [
+      "ent"
+     ]
+    },
+    {
+     "type": "shot",
+     "src": "shots/start-from-capital.webp",
+     "caption": "Documents with 3+ pages ask how you want to start.",
+     "roles": [
+      "cm"
+     ]
+    },
+    {
+     "type": "shot",
+     "src": "shots/start-from-insurance.webp",
+     "caption": "Documents with 3+ pages ask how you want to start.",
+     "roles": [
+      "ins"
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Template or scratch?",
+     "head": [
+      "Choice",
+      "You get",
+      "Pick it when"
+     ],
+     "rows": [
+      [
+       "Start from template",
+       "Every page of the template",
+       "Most pages fit your project"
+      ],
+      [
+       "Start from scratch",
+       "The cover, one blank page and the back cover",
+       "You want to build your own pages"
+      ]
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "The blank page works like a PowerPoint master slide: it keeps the background, an \"Add a title\" heading, the side bars, logo and page number.",
+      "Close Create without starting anything: press Esc, click ×, click outside it, or press Back.",
+      "New projects start on the Franklin Street design system. FS Websites and Competition Maps ask you to pick the client's brand."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Capital Markets projects open from your templates directly. Behind the scenes they live in the Marketing division and show in your Capital Markets view by their business line.",
+     "tone": "info",
+     "roles": [
+      "cm"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Admins and template editors can also start from a specific master: Template Library → **Use Master N**.",
+     "tone": "info",
+     "roles": [
+      "mka",
+      "mkt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "naming",
+   "title": "Naming your project",
+   "icon": "tag",
+   "lead": "StreetStudio builds the name from your business line plus your own words.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "universal": true,
+   "blocks": [
+    {
+     "type": "shot",
+     "src": "shots/naming.webp",
+     "caption": "Setup → Service and Line Selection → File name, with the live Full name preview."
+    },
+    {
+     "type": "table",
+     "title": "Examples",
+     "head": [
+      "Your selection",
+      "Name starts with"
+     ],
+     "rows": [
+      [
+       "IVS · Multifamily · Tampa",
+       "IVS-Multifamily Tampa"
+      ],
+      [
+       "PJM · Atlanta",
+       "PJM Atlanta"
+      ],
+      [
+       "PPM",
+       "PPM"
+      ]
+     ]
+    },
+    {
+     "type": "steps",
+     "title": "How to name it",
+     "items": [
+      "Go to **Setup → Service and Line Selection**.",
+      "Tick your service and line. The first one you pick sets the start of the name.",
+      "Under **File name**, type your part (e.g. \"Riverside\").",
+      "Check the **Full name** preview. Web projects also show the web file name."
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "Change the selection and the start of the name updates. Your words stay.",
+      "No name yet? It's \"Untitled …\", or \"<prefix> <type>\" once a line is picked.",
+      "You can still rename in the project bar. Keep the prefix at the start to keep the link.",
+      "Web pages are named frame-<line>-<name>.html, e.g. frame-ivs-multifamily-tampa-riverside.html. A page that's already live keeps its link."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Enterprise projects skip the Service and Line step.",
+     "tone": "info",
+     "roles": [
+      "ent"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "You're offered Capital Markets lines only.",
+     "tone": "info",
+     "roles": [
+      "cm"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "setup-intake",
+   "title": "Set up and add your files",
+   "icon": "upload",
+   "lead": "Tell StreetStudio who it's for, then hand it your material. It does the typing.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "universal": true,
+   "blocks": [
+    {
+     "type": "shot",
+     "src": "shots/setup.webp",
+     "caption": "Setup, step 1: pick the design system."
+    },
+    {
+     "type": "steps",
+     "title": "Setup",
+     "items": [
+      "**Design system:** Franklin Street, HWE, or a Custom system for a client's brand. HWE and custom systems re-colour and re-font every project type: decks, documents, emails, landing pages, market reports, pitch pages, Insurance decks and flyers, websites and maps. Decks also add the client's logo next to the FS logo. Switching back to Franklin Street restores the originals.",
+      "**Service and Line:** business line, sector and city.",
+      "**File name:** your words after the automatic prefix."
+     ]
+    },
+    {
+     "type": "shot",
+     "src": "shots/intake.webp",
+     "caption": "Intake: four drop zones."
+    },
+    {
+     "type": "steps",
+     "title": "Intake",
+     "items": [
+      "Drop files into any zone: **Images & logos**, **Excel & data**, **PDFs & documents**, **Website links**.",
+      "Claude reads them and fills in the matching text on your pages.",
+      "Each image gets a dropdown: pick a photo spot, or leave it Not placed.",
+      "If a file has tables your pages don't show yet, Intake offers to add them as new pages (up to 4 per file), just before the back cover. **Remove page** takes one out again."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "**PDFs work in every zone.** Drop a PDF into Images & logos and StreetStudio pulls out its pictures (up to 12) and places them in empty photo spots. A PDF with no pictures inside gives its first page as an image. Excel & data and PDFs & documents read a PDF's text and tables.",
+     "tone": "new"
+    },
+    {
+     "type": "note",
+     "text": "**Every template starts generic.** A new project gets the template's layout with placeholders, never another deal's content: copy, names, titles, addresses and emails show as **[bracketed instructions]**, figures as red 0s and photos (headshots too) as grey pictures. Headings, legal and CA wording, sources and Franklin Street's own name and offices stay. Running headers and footers are generic too (e.g. [Property name] · Market Overview), and short codes like T12 stay. A chart's axis numbers are its scale, never red 0s. Intake fills the brackets, and Verify and the brand check flag any left over.",
+     "tone": "new"
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "Market Report PDF has its own Brochure Intake, and Insurance Estimate has Estimate Intake. Team Deck Site has none.",
+      "Map Builder and Aerial maps use Intake for address lists instead (see POI & Competition Maps under Your project types)."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "editing",
+   "title": "Edit your pages",
+   "icon": "pencil",
+   "lead": "Every editor now works like Canva: a side panel on the left, a toolbar above the pages, and a bottom bar for pages and zoom. That covers decks, BOVs/OMs, brochures, collateral, team decks and sites, emails, websites, pitch pages, market reports, Insurance decks, flyers and team pages, and Template Library editors. Maps use Map Builder.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "universal": true,
+   "blocks": [
+    {
+     "type": "shot",
+     "src": "shots/slides.webp",
+     "caption": "Slides / Pages tab: the side panel on the left, Undo, Redo, shortcuts and Download next to the project tabs, and the bottom bar with Pages, zoom and Next."
+    },
+    {
+     "type": "note",
+     "text": "**New: the editor works like Canva everywhere.** A side panel (Elements · Text · Brand · Uploads · Pages · Maps · Studio), drag-and-drop, frames for photos, a Position panel with layers, Copy style, comments on items, page animations, zoom and Canva-style shortcuts.",
+     "tone": "new"
+    },
+    {
+     "type": "table",
+     "title": "Find your way around",
+     "head": [
+      "Where",
+      "What's there"
+     ],
+     "rows": [
+      [
+       "Next to the project tabs",
+       "**Undo**, **Redo**, the keyboard button (shortcuts list), **Present** and **Download**. Scroll down and they stay in a slim strip at the top of the pages"
+      ],
+      [
+       "Side panel (left)",
+       "Tabs **Elements · Text · Brand · Uploads · Pages · Maps · Studio**, with **Photo spot** (uploaded templates), **Master** and **Reset** at the bottom"
+      ],
+      [
+       "Toolbar (above the pages)",
+       "Shows while something is selected; changes with what you select. It sits in its own row above the pages, so selecting or typing never moves the page"
+      ],
+      [
+       "Bottom bar",
+       "**← previous step** and **Next: step →**, **Pages ˄** (thumbnails, click to jump), **Page n / N**, zoom **− / slider / +** and **Fit**"
+      ]
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "**Fold the side panel** by clicking the tab that's already open; only the tab strip stays and the pages get the room. Click any tab to open it again.",
+      "**Zoom** from 10% to 400%; **Fit** makes the pages fill the width (the default), but never bigger than the page's own size, so letter and square pages aren't framed by white strips. Zoomed in past the width, scroll sideways. StreetStudio remembers your zoom and whether the panel is folded.",
+      "On phones the side panel tabs become a row above the pages."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "The side panel",
+     "head": [
+      "Tab",
+      "What you can add or do"
+     ],
+     "rows": [
+      [
+       "Elements",
+       "Search box; shapes, lines and arrows, **frames** (rectangle, rounded, circle, arch), tables and charts, brand gradients, Contact, and the **brand icons** (search by keyword)"
+      ],
+      [
+       "Text",
+       "A heading, subheading or body text in the brand fonts, plus ready-made combinations: stat callout, quote, title + rule, a row of three stats"
+      ],
+      [
+       "Brand",
+       "Brand colours (click one to colour the selection), gradients, the Franklin Street logos, fonts, textures and **Client logos** (the 700+ logo search)"
+      ],
+      [
+       "Uploads",
+       "Upload pictures, or drag files from your desktop onto the panel or straight onto a page. Shows this project's uploads and its Intake pictures"
+      ],
+      [
+       "Pages",
+       "Thumbnails in order: click to jump, drag (or the arrows) to reorder, duplicate or delete; **Add page** and **Copy page** at the top"
+      ],
+      [
+       "Maps",
+       "**Add a map**: your map projects, newest first, with search. Click one to add its picture to the page, or drag it onto a page, photo spot or frame. **Update from Maps** refreshes maps that have changed. A map with no picture yet says to open it and click **Save for Documents**"
+      ],
+      [
+       "Studio",
+       "**Studio Fixes**: point at what should change, or describe it, with your latest requests. Pointing picks exactly what a click would select. \"Studio is working on it…\" shows until the fix is done"
+      ]
+     ]
+    },
+    {
+     "type": "steps",
+     "title": "Add something",
+     "items": [
+      "**Click a tile** to add it in the middle of the page you're looking at.",
+      "**Or drag it onto a page.** A dashed box shows its real size and snaps to the page and other items (hold ⌘ / Ctrl to place it freely). Esc cancels.",
+      "A picture dropped on a photo spot or frame fills it; anywhere else it becomes a picture on the page.",
+      "One **Undo** takes back a drop."
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "**Frames** hold a photo. Drop a picture on one (or Add photo in the toolbar) and it fills the frame, cropped to fit. Double-click the frame (or Crop) to zoom and choose which part shows. **Shape** switches rectangle, rounded, circle or arch; **Remove photo** empties it.",
+      "Lime can't be used for text on light pages; picking it there is refused."
+     ]
+    },
+    {
+     "type": "steps",
+     "title": "Select and change anything",
+     "items": [
+      "**Click once** to select the item under the cursor: a text block, photo, logo, shape, line, table, chart or something you added. Clicking the empty part of a card or panel selects the card.",
+      "**Double-click text** (or click text that's already selected) to type. Double-click a table to **Edit cells**; double-click a photo to **Crop**.",
+      "**Drag** to move. Corner handles resize (on text they scale the type; side handles set the width). The round handle underneath rotates (hold Shift for 15° steps).",
+      "**Select several:** Shift-click, ⌘-click, drag a box, or ⌘A. Then Align, Space evenly, Group / Ungroup or Position them.",
+      "Need the box around an item? **⋯ → Select parent.**"
+     ]
+    },
+    {
+     "type": "shot",
+     "src": "shots/edit-select.webp",
+     "caption": "A selected text block: teal outline, handles, a small toolbar on the item (lock, duplicate, delete, copy style, comment, ⋯), and the text toolbar above the pages."
+    },
+    {
+     "type": "table",
+     "title": "The toolbar changes with what you select",
+     "head": [
+      "Selected",
+      "The toolbar offers"
+     ],
+     "rows": [
+      [
+       "Text",
+       "Brand font, size − / +, colour (brand colours; lime only on dark pages), B / I / U, alignment, letter and line spacing, Effects (shadow, case), transparency, **Animate** and **Position**"
+      ],
+      [
+       "Photo",
+       "Replace, Client Logo, Remove, Crop (zoom and which part shows), Flip, transparency"
+      ],
+      [
+       "Shape",
+       "Fill (colour or gradient), border and corners, transparency"
+      ],
+      [
+       "Table",
+       "Edit cells; tables you added can also show as a table, bar, line or pie chart. Click **Settings** to open its settings in a panel on the right (it stays open until you close it)"
+      ],
+      [
+       "Chart",
+       "**Chart colors** (one row per colour; pick a row, then a colour), **Color one bar at a time**, **Reset to the template's colors**. Template charts also have **Edit data**"
+      ],
+      [
+       "Progress bar",
+       "**Bar colors**: Fill and Track, for this bar or every bar like it on the page"
+      ],
+      [
+       "Several items",
+       "Align, Space evenly, Group / Ungroup, Position, transparency"
+      ],
+      [
+       "Always",
+       "**Copy style** (paint roller), **Comment** (projects), Lock, Duplicate (items you added), Delete, ⋯ (the right-click menu)"
+      ]
+     ]
+    },
+    {
+     "type": "shot",
+     "src": "shots/edit-layers.webp",
+     "caption": "Position → Layers: every item on the page, front to back. Drag a row to restack it."
+    },
+    {
+     "type": "steps",
+     "title": "Position and layers",
+     "items": [
+      "Select an item and click **Position** in the toolbar (or right-click → **Position and layers**). A panel opens on the right; it stays open while you work, × closes it.",
+      "**Arrange:** Forward, Backward, To front, To back; align to the page (left, center, right, top, middle, bottom); with several selected, align them or space them evenly; exact X / Y / W / H and rotation.",
+      "**Layers:** every item on the page, front to back, with a preview. Click a row to select the item, **drag a row** to change what's in front, and lock or hide items one by one.",
+      "The master page's items (background, header or footer, frames) are listed under **Master page**, locked, with **Edit master page**."
+     ]
+    },
+    {
+     "type": "steps",
+     "title": "Copy style",
+     "items": [
+      "Select the item whose look you want and click the **paint roller** (toolbar or the small toolbar on the item).",
+      "Click another item. It takes the font, size, colour, weight, alignment, fill, border, corners and transparency.",
+      "Esc or clicking an empty spot cancels. ⌥⌘C / ⌥⌘V still copy and paste a style."
+     ]
+    },
+    {
+     "type": "steps",
+     "title": "Add a link to words",
+     "items": [
+      "Select some words (while typing, or in a selected text box).",
+      "Right-click → **Add link…**, click the link button in the text toolbar, or press **⌘K**.",
+      "Type a web address, email or phone number (https://, mailto: and tel: are added for you), or pick a page in the document.",
+      "To change it later, right-click the linked words → **Edit link…** or **Remove link**. With no words selected, the link goes on the whole item."
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "Links show underlined and clickable in Present, web versions, published pages and emails, and work in PDF and PowerPoint downloads.",
+      "In the editor, clicking a link selects it; it never opens it.",
+      "**Emails and phone numbers link themselves:** every email address and phone number (like 813.658.3333 or (813) 658-3333) on a page becomes a link everywhere, keeping the text's own colour."
+     ]
+    },
+    {
+     "type": "steps",
+     "title": "Chart colours and data",
+     "items": [
+      "Select a chart (or click one bar of a bar chart).",
+      "Click **Chart colors**. You get one row per colour in the chart, with how many bars, slices, points or lines use it.",
+      "Pick a row, then a colour: every mark in that colour changes. **Color one bar at a time** lets you change single bars, slices or points.",
+      "For template charts, **Edit data** shows a row per year or category and a column per series. Type a number to move the bar; leave it empty for the template's number. **Reset to the template's numbers** undoes it.",
+      "**Reset to the template's colors** puts the colours back."
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "Typing over a value label on a bar (or the matching table cell) moves that bar too. Axis labels are ordinary text, so a big change may need them retyped.",
+      "**Progress bars** (like units by community): click the fill or the track → **Bar colors** to set Fill and Track for this bar or every bar like it.",
+      "Swatches show your project's design system colours first, plus white, ink and a colour picker.",
+      "Most template charts are now live. A few are still pictures and can't be recoloured: some Quarterly Presentation slides and the King St market share donut. Insurance deck chart spots are placeholders; add a chart with Table or chart.",
+      "**Data bars** in tables (Edit cells → Conditional Formatting) come in teal, blue, dark blue, light blue or green."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Animate (how items come in when presented, on presentation links and on the web version)",
+     "head": [
+      "Setting",
+      "Choices"
+     ],
+     "rows": [
+      [
+       "Entrance",
+       "As designed · None · Fade · Rise · Pan · Pop · Slow zoom · Wipe"
+      ],
+      [
+       "Delay",
+       "0 to 5 seconds"
+      ],
+      [
+       "Duration",
+       "The style's default, or 0.2 to 4 seconds"
+      ],
+      [
+       "Play",
+       "Previews it on the page"
+      ],
+      [
+       "Animate page",
+       "Rise in order, Fade in, Pan in, Pop in or No motion for every item on the page, one after another; **As designed** puts the template's motion back; **Play page** previews it"
+      ]
+     ]
+    },
+    {
+     "type": "steps",
+     "title": "Comment on an item (projects)",
+     "items": [
+      "Select an item and click the **speech bubble** (toolbar or the small toolbar), or right-click → **Comment**.",
+      "Type your comment by the item (type **@** to mention someone; ⌘Enter posts).",
+      "A teal **pin** marks items with open comments. Click it to read them, **Resolve**, **Reply in Comments** or **Add a comment**.",
+      "In the Comments tab, **Show on page** takes you straight to the item. Resolving hides the pin."
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "**Smart guides** snap to the page edges and centre (pink) and to other items (teal), and show equal spacing. Hold ⌘ / Ctrl to drag without snapping.",
+      "Delete on a template item hides it; bring it back from **Hidden items**. ⌥-drag an item you added to copy it.",
+      "Rotation shows in every download.",
+      "On PDF-converted pages, resizing a picture cut from the page image scales it with its box; a replaced photo always fills its box."
+     ]
+    },
+    {
+     "type": "shot",
+     "src": "shots/edit-master.webp",
+     "caption": "Master: content dims and only the background, header, footer and frames can be selected."
+    },
+    {
+     "type": "steps",
+     "title": "Change the master page",
+     "items": [
+      "Backgrounds, headers, footers, page numbers, repeating logos and the large frames behind content are on the **master page**. On a normal page they're locked, so you can't move them by accident.",
+      "Click **Master** at the bottom of the side panel (or **Edit master page** in Layers). The banner says \"Editing the master page\".",
+      "Change colours, fonts, positions or footer text. The change applies to **every page** that has the same item.",
+      "Click an empty spot to select the **page background**: pick a colour, **Replace picture** or Reset.",
+      "Click **Done**."
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "Don't want the header, footer and frames on one page? With nothing selected, tick **Hide master items on this page**. The background stays.",
+      "On PDF-converted templates (like the Quarterly Presentation) the whole page picture is the background, so it's replaced as a whole; text lines, charts, maps and tables select directly.",
+      "On co-branded BOVs the cover's own logos are ordinary content; the running footer, logos and page numbers are master."
+     ]
+    },
+    {
+     "type": "shot",
+     "src": "shots/edit-grid.webp",
+     "caption": "Edit cells: a spreadsheet grid, with the ribbon docked in the panel on the right."
+    },
+    {
+     "type": "note",
+     "text": "**Tables work like Excel.** Double-click any table (or select it and click **▦ Edit cells**) to edit it as a grid. This works in every editor except emails. The table's settings and the ribbon sit in a panel on the right.",
+     "tone": "info"
+    },
+    {
+     "type": "steps",
+     "title": "Edit a table",
+     "items": [
+      "Click a cell, drag across a range, or click a column letter or row number. Shift + arrows extend the selection.",
+      "Type to replace a cell, or press **F2** / double-click to edit in place (Alt+Enter for a new line). Arrows, Tab and Enter move around.",
+      "**Paste from Excel or Google Sheets** to fill from the active cell. If it needs more rows, it asks first.",
+      "Use the **ribbon** for fonts, borders, fill, alignment, merge, number formats ($ % , decimals), conditional formatting, Format as Table and cell styles.",
+      "Insert or delete rows and columns, **AutoSum**, Sort, Find & Replace, or **Clear → Reset table to the template**.",
+      "Click **Done** (or press Esc, or click outside the table)."
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "Formulas work: SUM, AVERAGE, COUNT, MIN, MAX, IF, ROUND, ABS, plus + − × ÷ and cell references. They update when you insert or delete rows.",
+      "Sorting keeps the header, Total and merged rows in place.",
+      "A plain number pasted into a Percent cell is read as percent points.",
+      "A selected table also resizes as a whole from its handles; corners scale the text with it."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "**Emails** use the same editor with a fixed layout: select, restyle and type, but you can't move or add items. A master's layout edits in the Template Library carry into new projects.",
+     "tone": "info"
+    },
+    {
+     "type": "table",
+     "title": "Right-click anything",
+     "head": [
+      "Action",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Copy / Paste / Duplicate",
+       "Works on items you added"
+      ],
+      [
+       "Copy style / Paste style",
+       "Copies the look from one item to another"
+      ],
+      [
+       "Delete",
+       "Removes items you added; template items are hidden (bring them back from Hidden items)"
+      ],
+      [
+       "Position and layers · Lock",
+       "Arrange and pin items"
+      ],
+      [
+       "Comment",
+       "Comment on the item (page editor, projects)"
+      ],
+      [
+       "Add link… / Edit link… / Remove link",
+       "On the selected words, or the whole item: a web address, email, phone number, or another page in the document"
+      ],
+      [
+       "Alternative text",
+       "Describes an image for screen readers"
+      ]
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Shortcuts (page editor)",
+     "head": [
+      "Mac",
+      "Windows",
+      "Does"
+     ],
+     "rows": [
+      [
+       "⌘C / ⌘V",
+       "Ctrl+C / Ctrl+V",
+       "Copy / paste"
+      ],
+      [
+       "⌥⌘C / ⌥⌘V",
+       "Ctrl+Alt+C / Ctrl+Alt+V",
+       "Copy / paste style"
+      ],
+      [
+       "⌘D",
+       "Ctrl+D",
+       "Duplicate"
+      ],
+      [
+       "⌘A",
+       "Ctrl+A",
+       "Select everything on the page"
+      ],
+      [
+       "⌘K",
+       "Ctrl+K",
+       "Link"
+      ],
+      [
+       "⌘G / ⇧⌘G",
+       "Ctrl+G / Ctrl+Shift+G",
+       "Group / ungroup"
+      ],
+      [
+       "⌘] / ⌘[",
+       "Ctrl+] / Ctrl+[",
+       "Bring forward / send backward"
+      ],
+      [
+       "⌥⌘] / ⌥⌘[",
+       "Ctrl+Alt+] / Ctrl+Alt+[",
+       "To front / to back"
+      ],
+      [
+       "⌘B / ⌘I / ⌘U",
+       "Ctrl+B / Ctrl+I / Ctrl+U",
+       "Bold / italic / underline selected text"
+      ],
+      [
+       "Arrows",
+       "Arrows",
+       "Nudge 1 px (Shift: 10 px)"
+      ],
+      [
+       "+ / −",
+       "+ / −",
+       "Zoom in / out"
+      ],
+      [
+       "T · R · L · C",
+       "T · R · L · C",
+       "Add a text box, rectangle, line or circle"
+      ],
+      [
+       "⌘Z / ⇧⌘Z",
+       "Ctrl+Z / Ctrl+Shift+Z",
+       "Undo / redo"
+      ],
+      [
+       "Delete",
+       "Delete",
+       "Delete or hide"
+      ],
+      [
+       "Esc",
+       "Esc",
+       "Clear the selection (or cancel Copy style)"
+      ],
+      [
+       "?",
+       "?",
+       "Show the Keyboard shortcuts list"
+      ]
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "Shortcuts don't fire while you're typing in a box or in text on the page.",
+      "**✦ Studio Fixes**: point at something (it picks exactly what a click would select), describe the fix, click Fix it. A turning circle with \"Studio is working on it…\" shows until it's done. In the page editor it's the side panel's **Studio** tab; elsewhere it's the floating button. Your requests are listed in the Studio Fixes panel (Recent requests, **See all**), not in Comments.",
+      "**Red 0s** mark figures still to fill in, **grey boxes** mark photos still to add. The red disappears in downloads, but a 0 you didn't replace still prints."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "finish",
+   "title": "Share and finish",
+   "icon": "check",
+   "lead": "Share a link, get a QC review, and Mark Complete to lock and deliver the version.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "universal": true,
+   "blocks": [
+    {
+     "type": "shot",
+     "src": "shots/share.webp",
+     "caption": "Share (top right of every project) opens this panel."
+    },
+    {
+     "type": "table",
+     "title": null,
+     "head": [
+      "In the Share panel",
+      "What it does"
+     ],
+     "rows": [
+      [
+       "Status · version · progress",
+       "Where the project stands, with a checklist"
+      ],
+      [
+       "Share Working Project",
+       "Copies the StreetStudio link so a teammate can open it"
+      ],
+      [
+       "Quality check → Tag for QC",
+       "Pick a Marketing teammate; they get an email with a link. Tagged people show with Remove"
+      ],
+      [
+       "Web link",
+       "Open site ↗ · Copy link · Permanent link (web projects)"
+      ],
+      [
+       "Share Presentation Link",
+       "16:9 decks: publishes a click-through presentation that updates itself"
+      ],
+      [
+       "Downloads · Finished versions",
+       "Which files the project offers (**Open downloads →** opens the Download menu next to the project tabs), or the HTML and PDF of completed versions"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "text": "**Presentation links** show one slide at a time: arrow keys, click, swipe, full screen; add #N to open slide N. They update about 6 seconds after each edit, at the same link.",
+     "tone": "info"
+    },
+    {
+     "type": "shot",
+     "src": "shots/mark-complete.webp",
+     "caption": "Mark Complete asks you to confirm when the project isn't finished."
+    },
+    {
+     "type": "steps",
+     "title": "Mark Complete",
+     "items": [
+      "Click **Mark Complete** in the project header (or the Share panel). The last step has no Mark Complete or Next button.",
+      "StreetStudio checks a design system is chosen and the data check passed (if required), and warns if progress is under 95%.",
+      "The **brand check** flags placeholders, emoji, the firm name, off-brand colours and fonts, lime text on light backgrounds and copy mistakes, plus Claude's proofread and layout checks.",
+      "For each flag choose **Fix with Suggestion**, **Fix Myself**, or **Override** (needs a reason; Marketing reviews overrides). Doubled punctuation (,, or ..) gets a suggestion that keeps one mark.",
+      "The version is locked and saved in Projects → Versions & files. Web projects go live within seconds."
+     ]
+    },
+    {
+     "type": "table",
+     "title": "Where finished work goes",
+     "head": [
+      "Project type",
+      "Goes live on pages.franklinst.com?",
+      "Folder"
+     ],
+     "rows": [
+      [
+       "Market Report Site",
+       "Yes",
+       "report-landing-pages"
+      ],
+      [
+       "Pitch Deck & Site",
+       "Yes (unless \"Do Not Need a Site\", Enterprise)",
+       "pitch-decks"
+      ],
+      [
+       "Team Deck Site",
+       "Yes",
+       "team-deck-sites"
+      ],
+      [
+       "Email Templates",
+       "Yes (web version)",
+       "emails"
+      ],
+      [
+       "POI & Competition Maps",
+       "Yes",
+       "maps"
+      ],
+      [
+       "FS Website",
+       "Yes",
+       "websites"
+      ],
+      [
+       "Market Report PDF, Team Deck, Deal Deck, Brochures, BOV & OM, Insurance types",
+       "No, Drive copy only (Insurance can also save to your folder or SharePoint)",
+       "—"
+      ]
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "The project's status (e.g. In progress · v1) sits above its title.",
+      "**Progress** and the **Checklist** are at the top of the Comments tab."
+     ]
+    },
+    {
+     "type": "steps",
+     "title": "Change a finished project",
+     "items": [
+      "Click **Reopen as vN+1**.",
+      "Edit as usual. The live page keeps the old version until you finish.",
+      "Mark Complete again. It republishes to the same link."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "**Admins:** take a page down or change its web address in Admin → Published Sites → ⋯. To bring a page back, reopen the project and Mark Complete again.",
+     "tone": "info",
+     "roles": [
+      "mka"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Need a page taken down or its address changed? Ask an admin (Admin → Published Sites).",
+     "tone": "info",
+     "roles": [
+      "mkt",
+      "ent",
+      "cm",
+      "ins"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "teamwork",
+   "title": "Work together",
+   "icon": "users",
+   "lead": "Several people can work on one project. StreetStudio tracks every change and emails the right people.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "universal": true,
+   "blocks": [
+    {
+     "type": "shot",
+     "src": "shots/activity.webp",
+     "caption": "Activity: every change, newest first, with who and when."
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "**Activity** (next to Share) lists text edits, photos, pages added or moved, versions, overrides and comments. Filter by All, Edits, Versions & completion or Comments.",
+      "**Saving** is automatic. The bar shows Saving…, All changes saved, Offline, or Couldn't save (it retries; click Retry now).",
+      "Editing at the same time? Changes merge field by field.",
+      "Mark Complete while someone else is in the project and you'll see their names. **Complete Version** completes, then opens the next version so they can carry on.",
+      "Had it open when someone else completed it? Your edits never go into the locked version: choose **Continue in vN+1** or **Discard**."
+     ]
+    },
+    {
+     "type": "steps",
+     "title": "Talk it over in Comments",
+     "items": [
+      "Open the project's **Comments** tab. The number on the tab is how many team comments are still open.",
+      "**Post** a comment for the team. Type **@** and a name to mention a teammate.",
+      "**Reply** to keep the conversation in one thread.",
+      "Click **Resolve** when it's sorted; **Reopen** brings it back.",
+      "You can delete your own comment until someone replies to it.",
+      "Comments made on an item in the page editor show **On page n** and **Show on page**."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "The Comments tab is for your team: tag people and talk through revisions. Studio Fixes requests no longer show here; find them in the Studio Fixes panel on the editing tabs (Recent requests, **See all**). Every comment, reply and resolve also shows in Activity.",
+     "tone": "new"
+    },
+    {
+     "type": "table",
+     "title": "Emails from StreetStudio (streetstudio@franklinst.com)",
+     "head": [
+      "Email",
+      "When",
+      "Who gets it"
+     ],
+     "rows": [
+      [
+       "Tagged for QC",
+       "Someone tags you in Share → Quality check",
+       "The tagged Marketing teammate"
+      ],
+      [
+       "Someone started editing",
+       "Someone's first edit in a session",
+       "The project's owner (when someone else edits) and the project's team email list; once per person, project and day"
+      ],
+      [
+       "Version completed",
+       "Any Mark Complete",
+       "Owner, everyone in Activity, anyone tagged for QC, and the project's team email list"
+      ],
+      [
+       "QC override",
+       "Mark Complete with brand-check overrides",
+       "Marketing"
+      ],
+      [
+       "Bug report or suggestion",
+       "Report a Bug, Suggestion Box, Request a template",
+       "Every admin"
+      ]
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "Emails only go to @franklinst.com addresses on the people list, never to the person who caused them.",
+      "Every email links straight to the project.",
+      "**Don't want an email?** Turn it off for yourself in **Settings → Email notifications**."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "**Team emails:** everyone on your team hears when a team project is completed or someone starts editing it. Add colleagues to that list in **Settings → Your team**.",
+     "tone": "info",
+     "roles": [
+      "ent",
+      "cm"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "**Team emails:** for an Insurance project, the Version completed and Someone started editing emails go to that project's Insurance team only.",
+     "tone": "new",
+     "roles": [
+      "ins"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Marketing projects don't send team emails (that would email every Marketing person about every project). Marketing-division projects on a Capital Markets line go to the Capital Markets team list.",
+     "tone": "info",
+     "roles": [
+      "mka",
+      "mkt"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "**Admins:** turn each email on or off for everyone in Admin → Settings → **Email notifications**, which also lists the 50 most recent emails and their status. An email turned off there is off for everyone, whatever people chose for themselves.",
+     "tone": "info",
+     "roles": [
+      "mka"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "my-settings",
+   "title": "Your settings",
+   "icon": "gear",
+   "lead": "Everyone has their own Settings page: your profile, the emails you get, your team's email list and a few preferences.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "universal": true,
+   "blocks": [
+    {
+     "type": "shot",
+     "src": "shots/my-settings.webp",
+     "caption": "Settings: Profile, then Email notifications and the other sections below."
+    },
+    {
+     "type": "steps",
+     "title": "Open your settings",
+     "items": [
+      "Open it from the avatar button at the top right (**Settings**, or **Your settings** for admins), from **Settings** on the rail, or from **More** on a phone.",
+      "Pick a section and make your change. It saves as you go."
+     ]
+    },
+    {
+     "type": "table",
+     "title": null,
+     "head": [
+      "Section",
+      "What you can do"
+     ],
+     "rows": [
+      [
+       "Profile",
+       "See your name, ID, work email, team and role. An admin sets these in People & Access"
+      ],
+      [
+       "Email notifications",
+       "Turn off any StreetStudio email you don't want (you only see the ones you could get)"
+      ],
+      [
+       "Your team",
+       "See who gets your team's emails, **Add to Team**, and remove people you added (Enterprise and Capital Markets). Insurance people see **Your Insurance team** instead once Insurance teams are set up"
+      ],
+      [
+       "Insurance teams",
+       "Members of a team marked **Sees every Insurance team** who aren't admins: set up Insurance teams (see Insurance teams and saving)"
+      ],
+      [
+       "Team emails you're on",
+       "Lists teams you were added to; **Leave** takes you off"
+      ],
+      [
+       "New projects",
+       "Your default service and line: new projects start with it and are named from it"
+      ],
+      [
+       "Tours and how-to videos · Keyboard shortcuts",
+       "Quick help"
+      ],
+      [
+       "Sign out",
+       "Signs you out of StreetStudio"
+      ]
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "Adding someone to your team only adds them to your team's emails. It never changes their team, role or what they can see.",
+      "You can add people who are already in StreetStudio, have a work email, and can see your team's projects.",
+      "An email an admin turned off for everyone stays off."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "The New projects default isn't used for Enterprise projects (they skip Service and Line).",
+     "tone": "info",
+     "roles": [
+      "ent"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Marketing has no team email list. Marketing people and developers who already have an artist avatar can change it from the avatar menu or here.",
+     "tone": "info",
+     "roles": [
+      "mka",
+      "mkt"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "insurance",
+   "title": "Insurance teams and saving",
+   "icon": "shield",
+   "lead": "Insurance is split into teams, and Insurance projects can save their files straight to your folder or SharePoint.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ins"
+   ],
+   "universal": false,
+   "blocks": [
+    {
+     "type": "table",
+     "title": "Who sees which Insurance projects",
+     "head": [
+      "Who",
+      "Insurance projects they see"
+     ],
+     "rows": [
+      [
+       "Marketing, admins, and teams marked **Sees every Insurance team**",
+       "All of them, with an **Insurance team** filter on Projects"
+      ],
+      [
+       "An Insurance person on a team",
+       "Their team's projects, plus team-less ones they started"
+      ],
+      [
+       "An Insurance person with no team yet",
+       "Team-less ones they started; Home and Projects say \"Ask an admin to add you to an Insurance team\""
+      ]
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "The teams to start with: Conlon, Executive, Insurance Line, MarrDeed, Moore, Seacat, Small Business Unit, Starbuck and Young. Insurance Line and Executive see every Insurance team.",
+      "Nothing is split until the first person is assigned to a team. Until then, every Insurance person sees every Insurance project.",
+      "A new Insurance project belongs to the team of the person who started it. Duplicating one puts the copy in your own team.",
+      "Older projects with no team are seen by the \"see every team\" people and whoever started them.",
+      "Templates are shared by every team."
+     ]
+    },
+    {
+     "type": "steps",
+     "title": "Set up teams (admins and see-every-team members)",
+     "items": [
+      "Open **Admin Settings → People & Access → Insurance teams** (admins), or **Settings → Insurance teams** (members of a team that sees every Insurance team).",
+      "Add, rename or delete teams, and tick **Sees every Insurance team** where it applies.",
+      "Set each team's **SharePoint folder**.",
+      "Assign each Insurance person to one team.",
+      "To move a project to another team: **Share → Insurance team** (it's logged in Activity)."
+     ],
+     "roles": [
+      "mka",
+      "mkt"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Members of a team marked **Sees every Insurance team** (Insurance Line, Executive) set up teams in **Settings → Insurance teams** and move projects in **Share → Insurance team**. Everyone else: ask an admin to add you to your team.",
+     "tone": "info",
+     "roles": [
+      "ins"
+     ]
+    },
+    {
+     "type": "steps",
+     "title": "Save files to your folder or SharePoint",
+     "items": [
+      "Open the **Download** menu (or the Flyer PDF tab, Estimate & Downloads, or Share → Downloads) and pick where files go under **Save to**.",
+      "**This computer** downloads as usual.",
+      "**My folder** (Chrome or Edge) saves into a folder you pick once; StreetStudio remembers it in this browser. **Change folder** picks another; **One folder per project** adds a subfolder named after the project. A file with the same name is replaced.",
+      "**SharePoint** (when it's turned on) saves to your project team's SharePoint folder.",
+      "Your choice applies to every download from an open Insurance project. Every save is logged in Activity."
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "After **Mark Complete**, a bar offers **Save to <your folder>** (and **Save to SharePoint**) or **Not Now**. One click saves every file the project offers. Share → Downloads has the same button.",
+      "Safari and Firefox can't use My folder; files download as usual.",
+      "If StreetStudio can't reach your folder, it downloads the file instead and tells you.",
+      "Tip: pick a OneDrive-synced SharePoint folder as My folder and your files land in SharePoint."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "types",
+   "title": "Your project types",
+   "icon": "grid",
+   "lead": "The project types your team can start. Pick one for its steps.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "universal": false,
+   "blocks": [
+    {
+     "type": "types"
+    }
+   ]
+  },
+  {
+   "id": "projects",
+   "title": "Find and manage projects",
+   "icon": "folder",
+   "lead": "The Projects page lists every project you're allowed to see.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "universal": true,
+   "blocks": [
+    {
+     "type": "shot",
+     "src": "shots/projects.webp",
+     "caption": "Projects: views on the left, search and filters at the top, Recents and Folders below."
+    },
+    {
+     "type": "steps",
+     "title": "How to find a project",
+     "items": [
+      "Pick a view on the left: **All projects**, **Your projects**, a team, **Versions & files** or **Archived**.",
+      "Search (\"Search projects, folders and files\") or open a folder. All projects shows one folder per business line, then Enterprise, Insurance and No business line.",
+      "Narrow it with **Type, Business line, Owner, Date modified, Status**; sort by Last edited, Date created or Name; switch Grid or List.",
+      "Use a card's **⋯** menu (on Recents too): Duplicate, Versions & files, Start a new version, Archive / Unarchive."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Your Teams list shows Marketing, Enterprise, Capital Markets and Insurance. An **Insurance team** filter narrows Insurance projects by team. Admins can also **Delete** a project (permanent).",
+     "tone": "info",
+     "roles": [
+      "mka"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Your Teams list shows Marketing, Enterprise, Capital Markets and Insurance. An **Insurance team** filter narrows Insurance projects by team. Market Report Site requests (\"N site requests waiting\") show on All projects and Marketing.",
+     "tone": "info",
+     "roles": [
+      "mkt"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Your Teams list shows Enterprise.",
+     "tone": "info",
+     "roles": [
+      "ent"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Your Teams list shows Enterprise and Capital Markets.",
+     "tone": "info",
+     "roles": [
+      "cm"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Your Teams list shows Enterprise and Insurance. You see your Insurance team's projects (members of a team that sees every Insurance team see them all, with an Insurance team filter).",
+     "tone": "info",
+     "roles": [
+      "ins"
+     ]
+    },
+    {
+     "type": "shot",
+     "src": "shots/files.webp",
+     "caption": "Versions & files: one Drive per team you can see."
+    },
+    {
+     "type": "steps",
+     "title": "Download a finished version",
+     "items": [
+      "Go to **Projects → Versions & files**.",
+      "Pick your Drive and browse line › city › team › project › version.",
+      "Click **HTML Download** or **PDF Download** (no PDF for maps), or **Start a New Version**."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Drives: Marketing, Enterprise, Capital Markets and Insurance.",
+     "tone": "info",
+     "roles": [
+      "mka"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Drives: Marketing, Enterprise, Capital Markets and Insurance.",
+     "tone": "info",
+     "roles": [
+      "mkt"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Your Drive: Enterprise.",
+     "tone": "info",
+     "roles": [
+      "ent"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Drives: Enterprise and Capital Markets. Capital Markets projects are filed in the Capital Markets Drive.",
+     "tone": "info",
+     "roles": [
+      "cm"
+     ]
+    },
+    {
+     "type": "note",
+     "text": "Drives: Enterprise and Insurance.",
+     "tone": "info",
+     "roles": [
+      "ins"
+     ]
+    }
+   ]
+  },
+  {
+   "id": "brand",
+   "title": "Brand Library",
+   "icon": "brand",
+   "lead": "Click Brand on the rail for everything that keeps our work on-brand.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "universal": true,
+   "blocks": [
+    {
+     "type": "shot",
+     "src": "shots/brand.webp",
+     "caption": "Brand Library → Messaging → Rewrite in our voice."
+    },
+    {
+     "type": "table",
+     "title": null,
+     "head": [
+      "Tab",
+      "What's there"
+     ],
+     "rows": [
+      [
+       "Brand Guidelines PDF",
+       "The button at the top right"
+      ],
+      [
+       "Design System",
+       "Colours, type and the Franklin Street design system"
+      ],
+      [
+       "Messaging",
+       "Rewrite in Our Voice, Content Library, Voice & Rules, Home Base Messaging, By Audience"
+      ],
+      [
+       "Downloads",
+       "Guidelines, content ZIP, icon ZIPs, logo PNGs"
+      ],
+      [
+       "Specimen Cards · Website UI Kit",
+       "Reference material"
+      ],
+      [
+       "Client Logos",
+       "Search, category chips, PNG per logo or ZIP per category, ＋ Upload Logo"
+      ]
+     ]
+    }
+   ]
+  },
+  {
+   "id": "access",
+   "title": "What your team can see",
+   "icon": "eye",
+   "lead": "Your team, set by an admin in People & Access, decides which groups and projects you see.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "universal": true,
+   "blocks": [
+    {
+     "type": "roleabout"
+    },
+    {
+     "type": "table",
+     "title": "Every team at a glance",
+     "head": [
+      "Team",
+      "Groups in Create",
+      "Projects you see"
+     ],
+     "rows": [
+      [
+       "Marketing (and no team)",
+       "Marketing · Enterprise · Capital Markets · Insurance",
+       "Everything"
+      ],
+      [
+       "Capital Markets",
+       "Enterprise · Capital Markets",
+       "Enterprise projects; Marketing projects for an IVS line, Institutional (20M+) or Capital Advisory; projects you started; Market Reports you or your team started"
+      ],
+      [
+       "Insurance",
+       "Enterprise · Insurance",
+       "Enterprise projects; your Insurance team's projects (plus team-less ones you started); Market Reports you or your Insurance team started. Teams marked Sees every Insurance team see every Insurance project"
+      ],
+      [
+       "Enterprise",
+       "Enterprise",
+       "Enterprise projects; Market Reports you or your team started"
+      ]
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "A link to a project outside your views says \"This section isn't part of your team's menu.\" Another Insurance team's project says \"This project isn't available to you.\"",
+      "Anyone who can see a project can open, edit, Mark Complete and Reopen it.",
+      "Tour buttons on Home: everyone gets the Enterprise Tour; Insurance and Marketing also get the Insurance Tour.",
+      "Only admins can add people to StreetStudio or change anyone's role or team. Anyone can add colleagues to their team's emails in Settings → Your team.",
+      "Admins and members of a team marked Sees every Insurance team set up Insurance teams and move projects between them."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "admin",
+   "title": "Admin and Template Library",
+   "icon": "gear",
+   "lead": "Admin opens Settings straight away. The other admin pages are tabs along the top.",
+   "roles": [
+    "mka"
+   ],
+   "universal": false,
+   "blocks": [
+    {
+     "type": "shot",
+     "src": "shots/admin.webp",
+     "caption": "Admin → Settings → Email notifications."
+    },
+    {
+     "type": "table",
+     "title": "Admin → Settings",
+     "head": [
+      "Settings section",
+      "What you can do"
+     ],
+     "rows": [
+      [
+       "People & Access",
+       "Role, team, template editor and developer flags; Invite, Remove, Add Person. Click Save Changes. **Insurance teams** is here too"
+      ],
+      [
+       "Data Verification",
+       "Sources; require a clean data check before completion"
+      ],
+      [
+       "Site Updates",
+       "Show the \"Updates underway\" strip to everyone"
+      ],
+      [
+       "Email notifications",
+       "On/off per email for everyone; the 50 most recent emails"
+      ]
+     ]
+    },
+    {
+     "type": "note",
+     "text": "**Settings is simpler.** Team Tags and General are gone: tags are picked in each project's Setup, and changing the tag list now needs the StreetStudio team. Published Sites is its own Admin tab.",
+     "tone": "new"
+    },
+    {
+     "type": "shot",
+     "src": "shots/templates.webp",
+     "caption": "Template Library: every master, by group."
+    },
+    {
+     "type": "steps",
+     "title": "Manage templates",
+     "items": [
+      "Open **Admin → Template Library** (template editors: Team → Template Library, or Create → Template Library).",
+      "Pick a tab: Marketing, Enterprise, Insurance, Design Systems or Archive.",
+      "For each master: **Use Master N**, **Edit / View** (opens that type's own editor), or **⋯** Business lines, Archive, Delete.",
+      "Add a new one with **＋ Add template** (From a project, Upload a design (PDF), or Request a new template), or save a finished project with **Save as Master**."
+     ]
+    },
+    {
+     "type": "steps",
+     "title": "Upload a design as a template",
+     "items": [
+      "**＋ Add template → Upload a design (PDF)**: pick a PDF exported from Canva, InDesign or PowerPoint (up to 80 pages).",
+      "Choose the team, the document type (Pitch Deck, Deal Deck, BOV & OM, Brochures & One-Sheets, Market Report, Insurance Pitch Deck or Team Pages), business lines (Capital Markets needs one) and a name.",
+      "StreetStudio converts it in your browser: each page becomes a picture, and each line or paragraph of text becomes an editable text box in a brand font.",
+      "It's saved in the next free master slot and opens in the master editor. (If that type's slots are full, archive or delete a master first.)",
+      "Want a replaceable photo? Use **Make photo spot**: drag a box on a page, or select an item first. Every project started from the template gets it."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "**Deleting an uploaded design** is admins only: **⋯ → Delete uploaded design…** (also on the Archive tab). It tells you how many projects were started from it (they lose its pages) and can't be undone.",
+     "tone": "warn"
+    },
+    {
+     "type": "table",
+     "title": "The other admin tabs",
+     "head": [
+      "Tab",
+      "What it's for"
+     ],
+     "rows": [
+      [
+       "Report",
+       "Project counts by type, projects (progress, status, published link), people (created, completed), activity log; Export CSV. Time tracking has been removed"
+      ],
+      [
+       "Bugs & Suggestions",
+       "Open, Bugs, Suggestions, Fixed, Reviewed; Open Project, Mark Fixed / Reviewed, Reopen, Delete"
+      ],
+      [
+       "Published Sites",
+       "Every live page: Open page, Copy URL, Change URL, Take down"
+      ],
+      [
+       "Brand Overrides",
+       "Brand-check overrides waiting for Marketing review"
+      ]
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "PowerPoint PDFs convert better now: tabbed columns and contents pages stay apart, spaced-out capitals keep their word spaces, and every photo (including round headshots) becomes a photo spot, so new projects show grey placeholders. Pages are named from their titles.",
+      "Uploaded masters take their place by number among the built-in ones, so each built-in keeps its Use Master N.",
+      "Uploading a new template? Check that Edit opens that type's own editor, Use Master starts the right project, every download works, and the brand check passes on the untouched master."
+     ]
+    }
+   ]
+  },
+  {
+   "id": "help",
+   "title": "Get help",
+   "icon": "help",
+   "lead": "Stuck, spotted a problem, or have an idea?",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "universal": true,
+   "blocks": [
+    {
+     "type": "table",
+     "title": null,
+     "head": [
+      "Need",
+      "Do this"
+     ],
+     "rows": [
+      [
+       "Help from Marketing",
+       "Click **Support** at the bottom of the rail (Marketing Help / PIXEL form)"
+      ],
+      [
+       "Something's broken",
+       "Click **Report a Bug**; add a screenshot by clicking, dragging or pasting"
+      ],
+      [
+       "An idea",
+       "Click **Suggestion Box**"
+      ],
+      [
+       "A new template",
+       "Create → **Request a template**"
+      ],
+      [
+       "A walkthrough",
+       "Use the tour buttons on Home"
+      ]
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "\"Updates underway\" means a new release is going out.",
+      "\"StreetStudio just got better. Click here to update\" means a newer version is live; click it to load it."
+     ]
+    },
+    {
+     "type": "note",
+     "text": "There are no new artist avatars. If you already have one, you keep it and can change it from the avatar menu or Settings; everyone else shows their initials.",
+     "tone": "info",
+     "roles": [
+      "mka",
+      "mkt"
+     ]
+    }
+   ]
+  }
+ ],
+ "types": [
+  {
+   "id": "mrpdf",
+   "name": "Market Report PDF",
+   "icon": "doc",
+   "live": false,
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "what": "A market report brochure or quarterly report.",
+   "templates": {
+    "mka": "Market Overview Report, Capital Markets Quarterly Presentation, Multifamily Submarket Report (North Tampa), Project Management Quarterly Report",
+    "mkt": "Market Overview Report, Capital Markets Quarterly Presentation, Multifamily Submarket Report (North Tampa), Project Management Quarterly Report",
+    "cm": "Capital Markets Quarterly Presentation, Multifamily Submarket Report (North Tampa)",
+    "ent": "The shared Market Report templates (under Enterprise)",
+    "ins": "The shared Market Report templates (under Enterprise)"
+   },
+   "tabs": "Classic: Setup · Intake · Verify · Generated · Market Report Site · Comments. Page-document reports (Project Management, North Tampa, Quarterly Presentation): Setup · Intake · Pages · Comments, with **Download** next to the project tabs (PDF, Spreads for portrait reports, PowerPoint for the Quarterly Presentation).",
+   "steps": [
+    "**Intake (Brochure Intake):** run the Yardi data check, add photos (cover, spread, page 4, back, 3 headshots), drop data and messaging files, then **Generate Brochure**.",
+    "**Verify:** check against public sources or our assets; per issue choose Use \"…\", Fix in Intake, or It's correct.",
+    "**Generated:** Edit Text, Design Tweaks, **Download PDF**, save a Publuu link.",
+    "After completing, choose **Request from StreetWise** on the Market Report Site tab to get a web version."
+   ],
+   "finish": "Drive copy. If it has a live Market Report Site, completing republishes that site."
+  },
+  {
+   "id": "mrsite",
+   "name": "Market Report Site",
+   "icon": "globe",
+   "live": true,
+   "roles": [
+    "mka",
+    "mkt"
+   ],
+   "what": "The web version of a market report.",
+   "tabs": "Setup · Intake (points to the report) · Page Preview · Comments",
+   "steps": [
+    "Start from a completed report's **Request from StreetWise** (Projects shows \"N site requests waiting\": Review · Archive · Delete), or New Market Report Site and link a report in Setup.",
+    "**Page Preview:** edit the page right there, like Canva; ✦ Studio Fixes, Reset text / design. Editing never changes the PDF.",
+    "**Approve & Go Live** (requests) or Mark Complete."
+   ],
+   "finish": "Goes live in report-landing-pages. A new report version republishes it."
+  },
+  {
+   "id": "pitch",
+   "name": "Pitch Deck & Site",
+   "icon": "deck",
+   "live": true,
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "what": "A pitch deck with a matching web page.",
+   "templates": {
+    "mka": "IVS-Land, Project Management (portrait), Leasing, Pitch Deck (Houston Lake), Enterprise Strategy",
+    "mkt": "IVS-Land, Project Management (portrait), Leasing, Pitch Deck (Houston Lake), Enterprise Strategy",
+    "cm": "Pitch Deck (Houston Lake), Enterprise Strategy",
+    "ent": "Enterprise Strategy",
+    "ins": "Enterprise Strategy"
+   },
+   "tabs": "Setup · Intake · Slides · Site · Comments",
+   "steps": [
+    "**Slides:** edit with the page editor; pick Dark or Light in the Deck theme bar (custom design systems add As Designed, Randomize, Reset colors).",
+    "**Download** (next to the project tabs): PDF or PowerPoint.",
+    "**Site:** the same pages full width; ▶ Play Animations to preview.",
+    "Share → **Create Presentation Link** for a click-through version."
+   ],
+   "finish": "Goes live in pitch-decks (unless \"Do Not Need a Site\", Enterprise)."
+  },
+  {
+   "id": "deal",
+   "name": "Deal Deck",
+   "icon": "deck",
+   "live": false,
+   "roles": [
+    "mka",
+    "mkt"
+   ],
+   "what": "A deal deck (Multifamily BOV, River Pointe).",
+   "tabs": "Setup · Intake · Slides · Comments",
+   "steps": [
+    "Edit on **Slides** with the Deck theme bar.",
+    "**Download** (next to the project tabs): PDF or PowerPoint."
+   ],
+   "finish": "Drive copy only."
+  },
+  {
+   "id": "team",
+   "name": "Team Deck & Site",
+   "icon": "users",
+   "live": false,
+   "roles": [
+    "mka",
+    "mkt",
+    "cm"
+   ],
+   "what": "A capabilities or client proposal deck.",
+   "templates": {
+    "mka": "Capabilities, Client Proposal, and a Capabilities deck per business line",
+    "mkt": "Capabilities, Client Proposal, and a Capabilities deck per business line",
+    "cm": "The IVS Capabilities decks for your lines"
+   },
+   "tabs": "Setup · Intake · Pages · Edit Pages · PDF · Site · Comments",
+   "steps": [
+    "**Pages:** pick a preset (Capabilities / Client Proposal) or the line template; Duplicate, Remove, + Add pages.",
+    "**Edit Pages:** edit like Canva: click text to type, click a photo to replace it, or add items from the side panel.",
+    "**PDF:** Download PDF (11 × 8.5 landscape) or save a Publuu link.",
+    "**Site:** after downloading the PDF, click **Generate Site**, then Open the Site Project."
+   ],
+   "finish": "Drive copy. Its web page comes from the Team Deck Site."
+  },
+  {
+   "id": "teamsite",
+   "name": "Team Deck Site",
+   "icon": "globe",
+   "live": true,
+   "roles": [
+    "mka",
+    "mkt",
+    "cm"
+   ],
+   "what": "The web version of a team deck.",
+   "tabs": "Setup · Page Preview · Comments",
+   "steps": [
+    "Start from Team Deck → Site → **Generate Site** (or New Team Deck Site and pick the deck in Setup).",
+    "Page Preview shows the deck with the FS footer; edits there change the site only."
+   ],
+   "finish": "Goes live in team-deck-sites as a snapshot. After editing the deck, reopen the site and complete it again."
+  },
+  {
+   "id": "broch",
+   "name": "Brochures & One-Sheets",
+   "icon": "layers",
+   "live": false,
+   "roles": [
+    "mka",
+    "mkt"
+   ],
+   "what": "Project Management and Property Management brochures and one-sheets.",
+   "tabs": "Setup · Intake · Pages · Comments",
+   "steps": [
+    "Edit on **Pages**.",
+    "**Download** (next to the project tabs): PDF or PowerPoint."
+   ],
+   "finish": "Drive copy only."
+  },
+  {
+   "id": "bovom",
+   "name": "BOV & OM",
+   "icon": "doc",
+   "live": false,
+   "roles": [
+    "mka",
+    "mkt",
+    "cm"
+   ],
+   "what": "Broker opinions of value and offering memorandums.",
+   "templates": {
+    "mka": "IVS-Retail (7, some co-branded), IVS-Land, IVS-Multifamily (incl. the new BOV Presentation · Multifamily); Leasing via Use Master",
+    "mkt": "IVS-Retail (7, some co-branded), IVS-Land, IVS-Multifamily (incl. the new BOV Presentation · Multifamily); Leasing via Use Master",
+    "cm": "IVS-Retail (7, some co-branded), IVS-Land (Nebraska Ave), IVS-Multifamily (Goodman, River Pointe, BOV Presentation · Multifamily)"
+   },
+   "tabs": "Setup · Intake · Pages · Comments",
+   "steps": [
+    "Only IVS tags are offered in Setup.",
+    "Templates with a Confidentiality Agreement page add a CA picker (BOV / OM / Proposal) in Setup.",
+    "Rent schedules and comp tables move and scale as one piece.",
+    "**BOV Presentation · Multifamily** is a 50-slide 16:9 BOV (cover, team, market overview, financial analysis, rent and sale comps, marketing plan, case studies). It starts fully generic: every photo is a photo spot and its charts are live (Chart colors, Edit data or Intake). It has no CA page.",
+    "**Download** (next to the project tabs): PDF or PowerPoint."
+   ],
+   "finish": "Drive copy only."
+  },
+  {
+   "id": "email",
+   "name": "Email Templates",
+   "icon": "mail",
+   "live": true,
+   "roles": [
+    "mka",
+    "mkt"
+   ],
+   "what": "Capital Markets recap, Just Listed, Market Report and Portfolio Market Brief emails.",
+   "tabs": "Setup · Intake · Content · Preview & Export · Comments",
+   "steps": [
+    "Edit the email like Canva: select, restyle and type (the layout is fixed, so items can't be moved or added).",
+    "**Content:** fill each section (the recap also takes notes, spreadsheets or documents).",
+    "**Preview & Export:** check Desktop and Phone, then **Download for Outlook** or **Copy HTML for Constant Contact**.",
+    "Uploaded photos only work in Constant Contact after Mark Complete."
+   ],
+   "finish": "The web version goes live in emails."
+  },
+  {
+   "id": "maps",
+   "name": "POI & Competition Maps",
+   "icon": "pin",
+   "live": true,
+   "roles": [
+    "mka",
+    "mkt",
+    "ins"
+   ],
+   "what": "Map Builder maps (area, POI and competition maps in 2D or 3D) and Aerial Maps on your own aerial photo.",
+   "tabs": "Setup · Intake · Map · Web Page · Comments",
+   "steps": [
+    "**New Map** → **Map Builder** or **Aerial Map**. They replace the old Area, Competition and 3D maps.",
+    "**Map Builder:** search an address and **Set as Subject** (the star) or **Add Pin**; turn on place layers (Retail, Food & Beverage, Cafes and more) and click a place to **Add as Labeled Pin**. Use the bottom toolbar for pins, routes, text labels, size, font, colours, Satellite / Streets / Light and 2D / 3D. Drag a pin or its label to move it; labels find a free spot on their own, with a leader line back when the area is crowded.",
+    "**Intake (address lists):** drop a CSV or Excel file (columns like Name, Address, Latitude/Longitude, Notes, Category, Logo, Subject), a PDF such as an OM or comp list, or **Paste a list** (one per line, e.g. \"Name, 123 Main St, City\"; add \"(subject)\" to mark the subject). Check the **Address List**: each place is looked up; fix any marked \"Close… (check)\" or \"Couldn't find\" with an address or \"lat, lng\". Tick **Use**, pick the **Subject**, then **Place on Map**. Running it again replaces only the pins it placed; pins you placed by hand stay.",
+    "On an **Aerial Map**, Place on Map lists the places under **From Intake** in Pins & Labels: click a name, then click the photo where it goes.",
+    "**Competitors:** switch on a business line to show its competitors, or **Add on Map**. Marketing and admins can also **Import Competitors** from a CSV or Excel file and **Remove from List**.",
+    "**Aerial Map:** **Upload / Replace Aerial**, then add pins, labels, shapes, routes, logos and competitors on the photo.",
+    "**Save for Documents** stores a picture of the map for the editors' Maps tab. **Download PNG** or **Download PDF** from the header or ⋯.",
+    "The map uses your project's design system colours, fonts and logos. If it doesn't load, it retries on its own, then shows **Try again**.",
+    "Old Area, Competition, 3D and Aerial maps still open as before; **Open in Map Builder** makes a new copy with the same places, pins and labels.",
+    "**Web Page:** optionally add a password (the page is encrypted; recommended when competitors are shown)."
+   ],
+   "finish": "Goes live in maps."
+  },
+  {
+   "id": "site",
+   "name": "FS Website",
+   "icon": "globe",
+   "live": true,
+   "roles": [
+    "mka",
+    "mkt",
+    "ins"
+   ],
+   "what": "A full website (Kinetic). Use a Custom design system for a client's brand.",
+   "tabs": "Setup · Intake · Website · Comments",
+   "steps": [
+    "The Website tab shows how many placeholders are left.",
+    "**Edit Site:** Brand (logo, colours, fonts, password), Nav, Hero, Scrolling Band, About, Membership, Members, Events, Gallery, Testimonials, Contact form, Footer.",
+    "Preview on Desktop / Phone and with Show Password Screen."
+   ],
+   "finish": "Goes live in websites (encrypted if a password is set)."
+  },
+  {
+   "id": "inspitch",
+   "name": "Insurance Pitch Deck",
+   "icon": "shield",
+   "live": false,
+   "roles": [
+    "mka",
+    "mkt",
+    "ins"
+   ],
+   "what": "The 37-slide General Pitch Deck.",
+   "tabs": "Setup · Intake · Slides · Comments",
+   "steps": [
+    "Edit on **Slides** with the Deck theme bar.",
+    "**Download** (next to the project tabs): PDF or PowerPoint, or **Save to** your folder or SharePoint.",
+    "Older decks built from PowerPoint masters open in the older Pages / PDF editor."
+   ],
+   "finish": "Insurance Drive copy only."
+  },
+  {
+   "id": "insteam",
+   "name": "Insurance Team Pages",
+   "icon": "users",
+   "live": false,
+   "roles": [
+    "mka",
+    "mkt",
+    "ins"
+   ],
+   "what": "One team page: 16:9, 8.5 × 11 portrait or landscape.",
+   "tabs": "Setup · Intake · Pages · Comments",
+   "steps": [
+    "Real headshots are kept.",
+    "**Download** (next to the project tabs): PDF or PowerPoint, or **Save to** your folder or SharePoint."
+   ],
+   "finish": "Drive copy only."
+  },
+  {
+   "id": "insflyer",
+   "name": "Insurance Flyers",
+   "icon": "flag",
+   "live": false,
+   "roles": [
+    "mka",
+    "mkt",
+    "ins"
+   ],
+   "what": "Platform Overview, Service Line, Market Brief or Market Map flyers.",
+   "tabs": "Setup · Intake · Flyer · PDF · Comments",
+   "steps": [
+    "**Flyer:** click text, image spots and colour swatches; set the photo overlay or Change Photo.",
+    "Edit the flyer like Canva: click the photo to replace or crop it, or add items from the side panel.",
+    "**PDF:** download an 8.5 × 11 PDF, or **Save to** your folder or SharePoint."
+   ],
+   "finish": "Drive copy only."
+  },
+  {
+   "id": "insest",
+   "name": "Insurance Estimate",
+   "icon": "calc",
+   "live": false,
+   "roles": [
+    "mka",
+    "mkt",
+    "ins"
+   ],
+   "what": "An insurance estimate with a live total.",
+   "tabs": "Setup · Estimate Intake · Estimate & Downloads · Comments",
+   "steps": [
+    "**Estimate Intake:** fill Client & location, Units & square footage, Values, Rates, Checklist, Compare, and notes. The Live estimate updates as you type.",
+    "**Form · Sheet:** switch to **Sheet** to work in the estimate workbook's INPUT sheet as an Excel-style grid. Yellow input cells stay in step with the form; labels and calculated cells are locked (click one to see its formula). Pasting from Excel fills the input cells and skips locked ones.",
+    "**Estimate & Downloads:** Excel, PDF, or the original workbook format (it keeps the formatting you set in Sheet). **Save to** sends them to your folder or SharePoint."
+   ],
+   "finish": "Drive copy only."
+  }
+ ],
+ "whatsNew": [
+  {
+   "date": "2026-11-30",
+   "title": "Map Intake reads address lists",
+   "text": "Drop a spreadsheet, PDF or pasted list into a Map Builder or Aerial map's Intake, check the Address List, and Place on Map adds the subject and pins.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ins"
+   ],
+   "link": "types"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "New BOV Presentation · Multifamily",
+   "text": "A 50-slide 16:9 multifamily BOV template that starts fully generic, with live charts.",
+   "roles": [
+    "mka",
+    "mkt",
+    "cm"
+   ],
+   "link": "types"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Studio Fixes requests leave Comments",
+   "text": "Comments is now only for your team. Studio Fixes requests are listed in the Studio Fixes panel (Recent requests, See all).",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "teamwork"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Generic headers and footers",
+   "text": "Template running headers and footers no longer name a sample property, and chart axis numbers are never red 0s.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "setup-intake"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Live charts match the slide design",
+   "text": "Template charts now keep their rounded bars, highlight boxes, baselines and legend keys exactly as designed.",
+   "roles": [
+    "mka",
+    "mkt",
+    "cm"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Better PowerPoint uploads",
+   "text": "Uploaded PowerPoint PDFs keep columns and word spacing, and every photo becomes a photo spot.",
+   "roles": [
+    "mka"
+   ],
+   "link": "admin"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Links on words",
+   "text": "Select words and press ⌘K (or right-click → Add link…) to link a web address, email, phone number or page. Links work in Present, web pages, emails, PDFs and PowerPoint.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Emails and phone numbers link themselves",
+   "text": "Every email address and phone number on a page is now a clickable link in every output.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Chart and progress bar colours",
+   "text": "Select a chart → Chart colors to recolour a series or one bar at a time. Progress bars get Fill and Track colours.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Live template charts with Edit data",
+   "text": "Charts in the Quarterly Presentation, Multifamily Submarket Report and several BOVs are now live: change their colours and numbers with Edit data.",
+   "roles": [
+    "mka",
+    "mkt",
+    "cm"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Selecting never moves the page",
+   "text": "The toolbar has its own row above the pages, and table settings open from a Settings button. Fit no longer makes small pages bigger than their own size.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Map Builder: brand colours, PDF and smarter labels",
+   "text": "Maps use the project's design system, labels find a free spot on their own, Download PDF joins Download PNG, and a map that won't load offers Try again.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ins"
+   ],
+   "link": "types"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "⋯ menu on Recents",
+   "text": "Recent projects on Projects now have the same ⋯ menu as the cards below.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "projects"
+  },
+  {
+   "date": "2026-11-30",
+   "title": "Brand check fixes doubled punctuation",
+   "text": "Doubled marks like ,, or .. now come with a suggestion that keeps one.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "finish"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Templates start generic",
+   "text": "New projects get placeholders, never another deal's content: [bracketed instructions], red 0s and grey photos. Intake fills them in.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "setup-intake"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Design systems re-style every project type",
+   "text": "HWE and custom design systems now change the colours and fonts of documents, emails, landing pages, market reports, Insurance decks and flyers, websites and maps.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "setup-intake"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Every editor works like Canva",
+   "text": "Emails, websites, pitch pages, market reports, team decks and sites, Insurance flyers and Template Library editors now use the Canva-style editor. The ✎ Edit pane is gone.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Maps tab in the side panel",
+   "text": "Add a map project's picture to any page from the side panel's Maps tab, and Update from Maps when it changes.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Map Builder and Aerial Map",
+   "text": "New Map now offers Map Builder (2D/3D, place layers, competitors) and Aerial Map. Old maps still open and can be copied into Map Builder.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ins"
+   ],
+   "link": "types"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Import competitors",
+   "text": "Import a CSV or Excel list of competitors for Map Builder, shared with everyone.",
+   "roles": [
+    "mka",
+    "mkt"
+   ],
+   "link": "types"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Studio Fixes picks exactly what you click",
+   "text": "Pointing selects the same item a click would, and \"Studio is working on it…\" shows until the fix is done.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "A Canva-style side panel",
+   "text": "Elements, Text, Brand, Uploads, Pages and Studio tabs on the left. Click a tile to add it, or drag it onto a page.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Frames for photos",
+   "text": "Add a rectangle, rounded, circle or arch frame and drop a picture in; it fills the frame and you choose which part shows.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Position panel with layers",
+   "text": "Position opens a panel with Arrange and Layers: drag layers to restack, lock or hide items one by one.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Copy style with the paint roller",
+   "text": "Select an item, click the paint roller, then click another item to give it the same look.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "More animations",
+   "text": "New entrances (Pan, Pop, Slow zoom), a duration, a Play preview, and Animate page for the whole page at once.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Comment on an item",
+   "text": "Select an item and click the speech bubble. A pin marks it, and Show on page in Comments takes you back to it.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Canva-style keyboard shortcuts",
+   "text": "Layer, bold, nudge, zoom and quick-add shortcuts (T, R, L, C). Press ? to see them all.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Zoom, page thumbnails and step buttons",
+   "text": "A bottom bar with Pages, Page n / N, zoom and Fit, plus buttons to the previous and next step.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Undo, Redo and Download next to the tabs",
+   "text": "Undo, Redo, shortcuts, Present and Download sit next to the project tabs. The separate Download tab is gone.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Mark Complete in the header only",
+   "text": "Mark Complete is in the project header; progress and the checklist are at the top of the Comments tab.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "finish"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Four Drives",
+   "text": "Versions & files now has Marketing, Enterprise, Capital Markets and Insurance Drives, one per team you can see.",
+   "roles": [
+    "mka",
+    "mkt",
+    "cm"
+   ],
+   "link": "projects"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Insurance teams",
+   "text": "Insurance is split into teams: you see your own team's projects, and team emails go to that team only.",
+   "roles": [
+    "ins"
+   ],
+   "link": "insurance"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Insurance teams",
+   "text": "Insurance is split into teams. Set them up in People & Access → Insurance teams and filter Insurance projects by team.",
+   "roles": [
+    "mka"
+   ],
+   "link": "insurance"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Insurance teams",
+   "text": "Insurance is split into teams. Filter Insurance projects by team on Projects.",
+   "roles": [
+    "mkt"
+   ],
+   "link": "insurance"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Save Insurance files to your folder or SharePoint",
+   "text": "Pick This computer, My folder or SharePoint under Save to, and save every file in one click after Mark Complete.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ins"
+   ],
+   "link": "insurance"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Decks and documents edit like Canva",
+   "text": "Click anything on a page to select it and style it from the toolbar above. No more ✎ Edit slides button.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Master page",
+   "text": "Backgrounds, headers, footers and page numbers are on the master page. Click Master to change them on every page at once.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Tables work like Excel",
+   "text": "Double-click a table to edit it as a grid: paste from Excel, use formulas, formats, sort and AutoSum.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Your own Settings page",
+   "text": "Everyone now has Settings: profile, the emails you get, your team's email list and a default business line for new projects.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "my-settings"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Turn off emails you don't want",
+   "text": "Settings → Email notifications lets you switch off individual StreetStudio emails.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "my-settings"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Team emails",
+   "text": "Your team now hears when a team project is completed or someone starts editing it. Add colleagues in Settings → Your team.",
+   "roles": [
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "teamwork"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Upload a design as a template",
+   "text": "Template editors can turn a Canva, InDesign or PowerPoint PDF into an editable template.",
+   "roles": [
+    "mka"
+   ],
+   "link": "admin"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Upload a design as a template",
+   "text": "Template editors can turn a Canva, InDesign or PowerPoint PDF into an editable template from the Template Library.",
+   "roles": [
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "getting-around"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Insurance Estimate Sheet view",
+   "text": "Work in the estimate workbook's INPUT sheet as an Excel-style grid, in step with the form.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ins"
+   ],
+   "link": "types"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Simpler admin settings",
+   "text": "Team Tags and General are gone, Published Sites is its own tab, and the Report no longer tracks time.",
+   "roles": [
+    "mka"
+   ],
+   "link": "admin"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "No new artist avatars",
+   "text": "The first-visit avatar prompt is gone. Existing avatars stay; everyone else shows initials.",
+   "roles": [
+    "mka",
+    "mkt"
+   ],
+   "link": "help"
+  },
+  {
+   "date": "2026-11-25",
+   "title": "Team comments",
+   "text": "The Comments tab is now a team conversation: post, reply, @mention, and Resolve. Studio Fixes requests are folded underneath.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "teamwork"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Select several items at once",
+   "text": "Shift-click, ⌘-click or drag a box to select several items, then move, align or restyle them together.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Tables move as one piece",
+   "text": "Click a table once to select all of it; drag the corner to scale it and its text together.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Tag a teammate for QC",
+   "text": "Share → Quality check → Tag for QC emails a Marketing teammate a link.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "finish"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Email notifications",
+   "text": "StreetStudio now emails owners, QC reviewers, Marketing and admins when things happen.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "teamwork"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "PDFs in every drop zone",
+   "text": "Drop a PDF into Images & logos and its pictures go into empty photo spots.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "setup-intake"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Start from scratch and ＋ Add page",
+   "text": "Start a long document with just a cover, blank master page and back cover.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "start"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Project names from your business line",
+   "text": "The name now starts with your service and line, e.g. IVS-Multifamily Tampa.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "naming"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Presentation links",
+   "text": "Share a 16:9 deck as a click-through presentation that updates itself.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "finish"
+  },
+  {
+   "date": "2026-11-24",
+   "title": "Admin opens Settings directly",
+   "text": "Admin pages are now tabs along the top; Email notifications is a new Settings section.",
+   "roles": [
+    "mka"
+   ],
+   "link": "admin"
+  },
+  {
+   "date": "2026-11-23",
+   "title": "New Create pop-up and Projects page",
+   "text": "Create opens over any page; Projects lists everything with folders and filters.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "projects"
+  }
+ ]
+}
