@@ -240,7 +240,7 @@ function render() {
   });
   if (news.length) html += `<section class="sec" id="whats-new"><div class="sec-head"><span class="sec-icon">${ic('star', 22, '#C6D83B')}</span><h2>What's new</h2></div><p class="lead">Recent changes to StreetStudio, newest first.</p><div class="news">${news.map(n => `<a href="#${n.link}"><time datetime="${n.date}">${new Date(n.date + 'T12:00:00').toLocaleDateString('en-US', { month: 'short', day: 'numeric' })}</time><div><strong>${md(n.title)}</strong><span>${md(n.text)}</span></div></a>`).join('')}</div></section>`;
   document.getElementById('main').innerHTML = html;
-  document.getElementById('foot').innerHTML = `Live site: streetstudio.franklinst.com · Published pages: pages.franklinst.com · Screenshots taken from the live StreetStudio site on Nov 30, 2026. Guide built ${esc(DATA.meta.generated)} from ${esc(DATA.meta.source)} at ${esc(DATA.meta.commit)}.`;
+  document.getElementById('foot').innerHTML = `Live site: streetstudio.franklinst.com · Published pages: pages.franklinst.com · Screenshots taken from the live StreetStudio site (Nov 30 and Dec 9, 2026). Guide built ${esc(DATA.meta.generated)} from ${esc(DATA.meta.source)} at ${esc(DATA.meta.commit)}.`;
   markNav();
 }
 

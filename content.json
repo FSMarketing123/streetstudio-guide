@@ -1,9 +1,9 @@
 {
  "meta": {
   "source": "docs/WORKFLOWS.md (StreetStudio repo, main)",
-  "commit": "6860b48",
-  "commitDate": "2026-11-30 19:37",
-  "generated": "2026-11-30"
+  "commit": "cef7a05",
+  "commitDate": "2026-12-08",
+  "generated": "2026-12-09"
  },
  "roles": [
   {
@@ -663,7 +663,8 @@
       "**Double-click text** (or click text that's already selected) to type. Double-click a table to **Edit cells**; double-click a photo to **Crop**.",
       "**Drag** to move. Corner handles resize (on text they scale the type; side handles set the width). The round handle underneath rotates (hold Shift for 15° steps).",
       "**Select several:** Shift-click, ⌘-click, drag a box, or ⌘A. Then Align, Space evenly, Group / Ungroup or Position them.",
-      "Need the box around an item? **⋯ → Select parent.**"
+      "Need the box around an item? **⋯ → Select parent.**",
+      "Open a panel for the selection (Edit data, Chart colors, Crop, Effects, Animate, a link…) and the small toolbar on the item steps aside so it never covers the panel. Only one panel is open at a time, and opening a link box never moves the page."
      ]
     },
     {
@@ -771,6 +772,7 @@
      "type": "tips",
      "title": null,
      "items": [
+      "**Ask Studio to change a chart:** \"make the chart blue and teal\", \"make Net Absorption light blue\" or \"change 2026 deliveries to 40,000\". Plain color words use your brand colors. If there's more than one chart it could mean, Studio asks **Which chart do you mean?**; answer with the page number.",
       "Typing over a value label on a bar (or the matching table cell) moves that bar too. Axis labels are ordinary text, so a big change may need them retyped.",
       "**Progress bars** (like units by community): click the fill or the track → **Bar colors** to set Fill and Track for this bar or every bar like it.",
       "Swatches show your project's design system colours first, plus white, ink and a colour picker.",
@@ -1223,7 +1225,7 @@
      "title": "Talk it over in Comments",
      "items": [
       "Open the project's **Comments** tab. The number on the tab is how many team comments are still open.",
-      "**Post** a comment for the team. Type **@** and a name to mention a teammate.",
+      "**Post** a comment for the team. Type **@** and a name to mention a teammate; they get an email with a link.",
       "**Reply** to keep the conversation in one thread.",
       "Click **Resolve** when it's sorted; **Reopen** brings it back.",
       "You can delete your own comment until someone replies to it.",
@@ -1248,6 +1250,11 @@
        "Tagged for QC",
        "Someone tags you in Share → Quality check",
        "The tagged Marketing teammate"
+      ],
+      [
+       "Mentioned in a comment",
+       "Someone @mentions you in a comment or reply",
+       "The person mentioned"
       ],
       [
        "Someone started editing",
@@ -1789,21 +1796,22 @@
      "rows": [
       [
        "People & Access",
-       "Role, team, template editor and developer flags; Invite, Remove, Add Person. Click Save Changes. **Insurance teams** is here too"
+       "Role, team, work email, template editor and developer flags; Invite, Remove, Add Person. Click Save Changes. **Insurance teams** is here too"
       ],
       [
        "Data Verification",
        "Sources; require a clean data check before completion"
       ],
       [
-       "Site Updates",
-       "Show the \"Updates underway\" strip to everyone"
-      ],
-      [
        "Email notifications",
        "On/off per email for everyone; the 50 most recent emails"
       ]
      ]
+    },
+    {
+     "type": "note",
+     "tone": "warn",
+     "text": "**Always add new people with their work email.** Until someone has signed in, their work email and name must both match to let them in; a person with no email on the list no longer gets in by name alone. Site Updates is gone: updates now arrive without the \"Updates underway\" strip."
     },
     {
      "type": "note",
@@ -1829,16 +1837,24 @@
      "type": "steps",
      "title": "Upload a design as a template",
      "items": [
-      "**＋ Add template → Upload a design (PDF)**: pick a PDF exported from Canva, InDesign or PowerPoint (up to 80 pages).",
+      "**＋ Add template → Upload a design (PDF)**: pick a PDF exported from Canva, InDesign or PowerPoint, or a scan (up to 80 pages).",
       "Choose the team, the document type (Pitch Deck, Deal Deck, BOV & OM, Brochures & One-Sheets, Market Report, Insurance Pitch Deck or Team Pages), business lines (Capital Markets needs one) and a name.",
-      "StreetStudio converts it in your browser: each page becomes a picture, and each line or paragraph of text becomes an editable text box in a brand font.",
-      "It's saved in the next free master slot and opens in the master editor. (If that type's slots are full, archive or delete a master first.)",
-      "Want a replaceable photo? Use **Make photo spot**: drag a box on a page, or select an item first. Every project started from the template gets it."
+      "Click **Convert and Add** and keep working: the template shows at once in its section as a grey card with a progress bar (\"Converting… page 7 of 28\"), and a message with **Open it** tells you when it's ready. If you close the tab, **Resume** picks up where it stopped.",
+      "Each page becomes a picture, and each line or paragraph of text an editable text box in a brand font. Photos become photo spots, so new projects show grey placeholders. It's saved in the next free master slot (if that type's slots are full, archive or delete a master first).",
+      "Want another replaceable photo? Use **Make photo spot**: drag a box on a page, or select an item first. Every project started from the template gets it."
+     ]
+    },
+    {
+     "type": "tips",
+     "title": null,
+     "items": [
+      "**Scanned PDFs** come in with their words as editable text, taken out of the page behind them. Words printed over a photo stay in the photo and become text once the photo is replaced; the navy fade, lime bars and logo over a photo stay on top of a new one. A scan with no readable text says so; tick **Keep it as pictures** to convert it anyway.",
+      "**Reconvert from PDF…** (admins, ⋯ on an uploaded template) converts it again with the latest improvements. It keeps its name, business lines and the projects started from it."
      ]
     },
     {
      "type": "note",
-     "text": "**Deleting an uploaded design** is admins only: **⋯ → Delete uploaded design…** (also on the Archive tab). It tells you how many projects were started from it (they lose its pages) and can't be undone.",
+     "text": "**Deleting an uploaded design** is admins only: **⋯ → Delete uploaded design…** (also on the Archive tab). It tells you how many projects were started from it (they lose its pages) and can't be undone. Deleting the card of the last template that uses an uploaded design also asks whether to delete the uploaded design; Cancel keeps it.",
      "tone": "warn"
     },
     {
@@ -1918,7 +1934,7 @@
       ],
       [
        "A walkthrough",
-       "Use the tour buttons on Home"
+       "Use the tour buttons on Home, the **How-to** button on each project type in Create and Projects, or Settings → Tours and how-to videos"
       ]
      ]
     },
@@ -1926,8 +1942,8 @@
      "type": "tips",
      "title": null,
      "items": [
-      "\"Updates underway\" means a new release is going out.",
-      "\"StreetStudio just got better. Click here to update\" means a newer version is live; click it to load it."
+      "**Updates arrive quietly.** StreetStudio updates itself at a natural break (going to Home or Projects, opening another project, switching project tabs, or coming back after a while), only once your changes are saved and nothing is running. You land back where you were, with a short \"StreetStudio was updated\" note.",
+      "\"StreetStudio just got better. Click here to update\" shows only if you've worked for half an hour without a break; click it to load the new version."
      ]
     },
     {
@@ -1957,18 +1973,19 @@
    ],
    "what": "A market report brochure or quarterly report.",
    "templates": {
-    "mka": "Market Overview Report, Capital Markets Quarterly Presentation, Multifamily Submarket Report (North Tampa), Project Management Quarterly Report",
-    "mkt": "Market Overview Report, Capital Markets Quarterly Presentation, Multifamily Submarket Report (North Tampa), Project Management Quarterly Report",
+    "mka": "Market Overview Report, Capital Markets Quarterly Presentation, Multifamily Submarket Report (North Tampa), Project Management Quarterly Report, Market Survey · Office & Industrial (Leasing)",
+    "mkt": "Market Overview Report, Capital Markets Quarterly Presentation, Multifamily Submarket Report (North Tampa), Project Management Quarterly Report, Market Survey · Office & Industrial (Leasing)",
     "cm": "Capital Markets Quarterly Presentation, Multifamily Submarket Report (North Tampa)",
     "ent": "The shared Market Report templates (under Enterprise)",
     "ins": "The shared Market Report templates (under Enterprise)"
    },
-   "tabs": "Classic: Setup · Intake · Verify · Generated · Market Report Site · Comments. Page-document reports (Project Management, North Tampa, Quarterly Presentation): Setup · Intake · Pages · Comments, with **Download** next to the project tabs (PDF, Spreads for portrait reports, PowerPoint for the Quarterly Presentation).",
+   "tabs": "Classic: Setup · Intake · Verify · Generated · Market Report Site · Comments. Page-document reports (Project Management, North Tampa, Quarterly Presentation, Market Survey): Setup · Intake · Pages · Comments, with **Download** next to the project tabs (PDF, Spreads for portrait reports, PowerPoint for the landscape ones).",
    "steps": [
     "**Intake (Brochure Intake):** run the Yardi data check, add photos (cover, spread, page 4, back, 3 headshots), drop data and messaging files, then **Generate Brochure**.",
     "**Verify:** check against public sources or our assets; per issue choose Use \"…\", Fix in Intake, or It's correct.",
     "**Generated:** Edit Text, Design Tweaks, **Download PDF**, save a Publuu link.",
-    "After completing, choose **Request from StreetWise** on the Market Report Site tab to get a web version."
+    "After completing, choose **Request from StreetWise** on the Market Report Site tab to get a web version.",
+    "**Market Survey · Office & Industrial** (Leasing) is a 28-page landscape tour book: cover, two property maps, a page for each property and space, About Us, Our Locations and back cover. Every word is editable and every photo, map and floor plan can be replaced."
    ],
    "finish": "Drive copy. If it has a live Market Report Site, completing republishes that site."
   },
@@ -2088,11 +2105,12 @@
     "mka",
     "mkt"
    ],
-   "what": "Project Management and Property Management brochures and one-sheets.",
+   "what": "Project Management, Property Management and Leasing brochures, one-sheets and flyers.",
    "tabs": "Setup · Intake · Pages · Comments",
    "steps": [
-    "Edit on **Pages**.",
-    "**Download** (next to the project tabs): PDF or PowerPoint."
+    "Pick a template: Project Management (Program one-sheet, Build-to-Suit, Services, Cannabis), Property Management (2026 brochure, Facilities Management) or Leasing (**Flyers · Office & Industrial**: the landlord rep flyer and five tenant rep flyers, front and back; new projects are named \"Untitled Flyer\").",
+    "Edit on **Pages**. Every photo can be replaced; a new photo keeps the fades and tints over it.",
+    "**Download** (next to the project tabs): PDF, Spreads for portrait ones, or PowerPoint. Pages with a navy or other colored background keep it in the PDF and PowerPoint."
    ],
    "finish": "Drive copy only."
   },
@@ -2108,9 +2126,9 @@
    ],
    "what": "Broker opinions of value and offering memorandums.",
    "templates": {
-    "mka": "IVS-Retail (7, some co-branded), IVS-Land, IVS-Multifamily (incl. the new BOV Presentation · Multifamily); Leasing via Use Master",
-    "mkt": "IVS-Retail (7, some co-branded), IVS-Land, IVS-Multifamily (incl. the new BOV Presentation · Multifamily); Leasing via Use Master",
-    "cm": "IVS-Retail (7, some co-branded), IVS-Land (Nebraska Ave), IVS-Multifamily (Goodman, River Pointe, BOV Presentation · Multifamily)"
+    "mka": "IVS-Retail (7, some co-branded), IVS-Land, IVS-Multifamily (incl. BOV Presentation · Multifamily and the new BOV · Multifamily (Lakeshore)); Leasing via Use Master",
+    "mkt": "IVS-Retail (7, some co-branded), IVS-Land, IVS-Multifamily (incl. BOV Presentation · Multifamily and the new BOV · Multifamily (Lakeshore)); Leasing via Use Master",
+    "cm": "IVS-Retail (7, some co-branded), IVS-Land (Nebraska Ave), IVS-Multifamily (Goodman, River Pointe, BOV Presentation · Multifamily, BOV · Multifamily (Lakeshore))"
    },
    "tabs": "Setup · Intake · Pages · Comments",
    "steps": [
@@ -2118,6 +2136,7 @@
     "Templates with a Confidentiality Agreement page add a CA picker (BOV / OM / Proposal) in Setup.",
     "Rent schedules and comp tables move and scale as one piece.",
     "**BOV Presentation · Multifamily** is a 50-slide 16:9 BOV (cover, team, market overview, financial analysis, rent and sale comps, marketing plan, case studies). It starts fully generic: every photo is a photo spot and its charts are live (Chart colors, Edit data or Intake). It has no CA page.",
+    "**BOV · Multifamily (Lakeshore)** is a 25-page 11 × 8.5 BOV under Create → Capital Markets: photo cover, contents, deal team and advisor bios, valuation summary, unit mix, income and expenses, loan and rehab, rent and sale comps with maps, About Us, The Franklin Street Advantage, Our Locations and contact page. Photos, headshots, the client logo, comp maps and the rent chart are photo spots that keep the fades and tints over them. New projects start clean; Franklin Street's own pages stay as they are. It has no CA page.",
     "**Download** (next to the project tabs): PDF or PowerPoint."
    ],
    "finish": "Drive copy only."
@@ -2155,14 +2174,17 @@
    "tabs": "Setup · Intake · Map · Web Page · Comments",
    "steps": [
     "**New Map** → **Map Builder** or **Aerial Map**. They replace the old Area, Competition and 3D maps.",
-    "**Map Builder:** search an address and **Set as Subject** (the star) or **Add Pin**; turn on place layers (Retail, Food & Beverage, Cafes and more) and click a place to **Add as Labeled Pin**. Use the bottom toolbar for pins, routes, text labels, size, font, colours, Satellite / Streets / Light and 2D / 3D. Drag a pin or its label to move it; labels find a free spot on their own, with a leader line back when the area is crowded.",
-    "**Intake (address lists):** drop a CSV or Excel file (columns like Name, Address, Latitude/Longitude, Notes, Category, Logo, Subject), a PDF such as an OM or comp list, or **Paste a list** (one per line, e.g. \"Name, 123 Main St, City\"; add \"(subject)\" to mark the subject). Check the **Address List**: each place is looked up; fix any marked \"Close… (check)\" or \"Couldn't find\" with an address or \"lat, lng\". Tick **Use**, pick the **Subject**, then **Place on Map**. Running it again replaces only the pins it placed; pins you placed by hand stay.",
-    "On an **Aerial Map**, Place on Map lists the places under **From Intake** in Pins & Labels: click a name, then click the photo where it goes.",
-    "**Competitors:** switch on a business line to show its competitors, or **Add on Map**. Marketing and admins can also **Import Competitors** from a CSV or Excel file and **Remove from List**.",
-    "**Aerial Map:** **Upload / Replace Aerial**, then add pins, labels, shapes, routes, logos and competitors on the photo.",
-    "**Save for Documents** stores a picture of the map for the editors' Maps tab. **Download PNG** or **Download PDF** from the header or ⋯.",
-    "The map uses your project's design system colours, fonts and logos. If it doesn't load, it retries on its own, then shows **Try again**.",
-    "Old Area, Competition, 3D and Aerial maps still open as before; **Open in Map Builder** makes a new copy with the same places, pins and labels.",
+    "**Map Builder** has the same side panel as your pages, on the left of the map (click the open tab to hide it): **Search** (find an address, **Set as Subject** for the star, **Add Pin**) · **Places** (Retail, Food & Beverage, Cafes, Gas Stations and more) · **Pins** (pins, markers, text, routes and **Label style**) · **Logos** · **Areas** (Radius Rings, Drive-Time Areas, Districts, Drive Times, Traffic Counts, Competitors) · **Map** (Satellite / Streets / Light, 2D or 3D, **Road names** on or off, legend, Client Brand). The toolbar under the map keeps the drawing tools and Fit.",
+    "**Nearby places** show when you zoom in to street level and update as you move the map; click one to **Add as Labeled Pin** or **Hide**. Drag a pin or its label to move it; labels find a free spot on their own, clear of the client logo, drive time cards and legend.",
+    "**Store logos appear on their own:** a pin named after a known store or restaurant (Publix, Starbucks…) gets its logo. For a pin you add or rename, the panel offers the match with **Use Logo**; **Remove logo** keeps it off.",
+    "**Radius Rings** circle the subject at 1, 3 and 5 miles (change the miles, colors and labels). **Drive-Time Areas** shows where you can drive in 5, 10 and 15 minutes: **Create**, then **Refresh** after moving the star or changing the minutes. **Traffic Counts** shows daily vehicle counts on major roads in FL, GA, TN, TX, OH, NC and NY; click one to keep it.",
+    "**Districts:** **Draw a District**, click its corners, **Done**; name it, color it, drag the name. **Drive Times** adds up to four cards along the bottom (\"5-Minute Drive East to…\"). **Client Brand** puts the client's logo, name, title and colors in a corner. These three work on Aerial maps too.",
+    "**Intake (address lists):** drop a CSV or Excel file (columns like Name, Address, Latitude/Longitude, Notes, Category, Logo, Subject), a PDF such as an OM or comp list, or **Paste a list** (one per line, e.g. \"Name, 123 Main St, City\"; add \"(subject)\" to mark the subject). Check the **Address List**: fix any marked \"Close… (check)\" or \"Couldn't find\" with an address or \"lat, lng\". Tick **Use**, pick the **Subject**, then **Place on Map**. Running it again replaces only the pins it placed.",
+    "**Competitors** (Areas tab): switch on a business line to show its competitors, or **Add on Map**. Marketing and admins can also **Import Competitors** from a CSV or Excel file and **Remove from List**.",
+    "**Aerial Map:** the **Aerial** tab has **Upload / Replace Aerial**, Fit and Draw a Route or Shape; then Pins, Logos, Areas (Districts, Drive Times, Competitors) and Map (legend, Client Brand). Place on Map lists Intake places under **From Intake** in Pins: click a name, then the photo.",
+    "**Save for Documents** stores a picture of the map for the editors' Maps tab. **Download PNG** or **Download PDF** from the header; rings, areas, counts, districts and cards all print.",
+    "The map uses your project's design system colors, fonts and logos. If it doesn't load, it retries on its own, then shows **Try again**.",
+    "Old Area, Competition, 3D and Aerial maps still open as before; **Open in Map Builder** makes a new copy with the same places, pins, labels, districts, drive time cards and client branding.",
     "**Web Page:** optionally add a password (the page is encrypted; recommended when competitors are shown)."
    ],
    "finish": "Goes live in maps."
@@ -2264,6 +2286,178 @@
  ],
  "whatsNew": [
   {
+   "date": "2026-12-07",
+   "title": "Map Builder has a side panel",
+   "text": "Search, Places, Pins, Logos, Areas and Map tabs sit on the left like the page editor; click the open tab to see more map.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ins"
+   ],
+   "link": "types"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Radius rings, drive-time areas and traffic counts",
+   "text": "Circle the property at 1, 3 and 5 miles, show 5/10/15-minute drive areas, and add daily traffic counts on major roads.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ins"
+   ],
+   "link": "types"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Districts, drive time cards and client branding",
+   "text": "Shade a submarket, add up to four drive time cards, and put the client's logo and colors on Map Builder and Aerial maps.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ins"
+   ],
+   "link": "types"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Store logos and road names",
+   "text": "Pins named after known stores get their logo on their own, and Road names can be switched off for a cleaner map.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ins"
+   ],
+   "link": "types"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Nearby places load reliably",
+   "text": "Places show within a second or two at street level, and an empty area says so instead of loading forever.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ins"
+   ],
+   "link": "types"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "New BOV · Multifamily (Lakeshore)",
+   "text": "A 25-page multifamily BOV under Create → Capital Markets; photos, headshots and comp maps are replaceable.",
+   "roles": [
+    "mka",
+    "mkt",
+    "cm"
+   ],
+   "link": "types"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "New Market Survey and OI Flyers",
+   "text": "Leasing templates: a 28-page Office & Industrial tour book and six landlord / tenant rep flyers.",
+   "roles": [
+    "mka",
+    "mkt"
+   ],
+   "link": "types"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Dark pages stay dark in downloads",
+   "text": "Pages with a navy or colored background keep it in the PDF and PowerPoint.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Panels stay clear of the small toolbar",
+   "text": "Opening Edit data, Chart colors, Crop or another panel moves the item's small toolbar out of the way.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Studio changes charts",
+   "text": "Ask Studio Fixes to recolor a chart or change its numbers; it asks which chart if it isn't sure.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "editing"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Mentions send an email",
+   "text": "@mention a teammate in a comment and they get an email with a link.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "teamwork"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Keep working while a template uploads",
+   "text": "Uploads convert in the background with a progress card, and scanned PDFs become editable templates.",
+   "roles": [
+    "mka"
+   ],
+   "link": "admin"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Reconvert an uploaded template",
+   "text": "⋯ → Reconvert from PDF brings the latest conversion fixes to a template you already uploaded.",
+   "roles": [
+    "mka"
+   ],
+   "link": "admin"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "Updates arrive quietly",
+   "text": "StreetStudio updates itself at a natural break and brings you back where you were; the \"Updates underway\" strip is gone.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "help"
+  },
+  {
+   "date": "2026-12-07",
+   "title": "New tours and how-to videos",
+   "text": "The Platform, Admin, Enterprise and Insurance tours and every how-to video show today's screens.",
+   "roles": [
+    "mka",
+    "mkt",
+    "ent",
+    "cm",
+    "ins"
+   ],
+   "link": "help"
+  },
+  {
    "date": "2026-11-30",
    "title": "Map Intake reads address lists",
    "text": "Drop a spreadsheet, PDF or pasted list into a Map Builder or Aerial map's Intake, check the Address List, and Place on Map adds the subject and pins.",
@@ -2314,7 +2508,7 @@
   {
    "date": "2026-11-30",
    "title": "Live charts match the slide design",
-   "text": "Template charts now keep their rounded bars, highlight boxes, baselines and legend keys exactly as designed.",
+   "text": "Template charts now keep their rounded bars, baselines and legend keys exactly as designed.",
    "roles": [
     "mka",
     "mkt",
